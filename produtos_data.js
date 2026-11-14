@@ -1639,11 +1639,11 @@ const produtosData = [
   },
   {
     "ID_produto": "SC9VN10SI",
-    "Produto": "Tops",
+    "Produto": "Top",
     "Descrição": "Tops Malha Fem- apenas no shop Campo Grande",
     "Genero": "Feminino",
     "Preço_original": 159.99,
-    "Promoçao": NaN,
+    "Promoçao": 89.99,
     "134": 0,
     "135": 10,
     "434": 0,
