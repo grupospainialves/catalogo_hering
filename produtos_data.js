@@ -33,13 +33,13 @@ const produtosData = [
     "Descrição": "Calcas Moletom Masc",
     "Genero": "Masculino",
     "Preço_original": 159.99,
-    "Promoçao": 89.99,
+    "Promoçao": NaN,
     "134": 6,
     "135": 22,
     "434": 11,
     "471": 7,
     "675": 13,
-    "Obs": 159.99
+    "Obs": NaN
   },
   {
     "ID_produto": "3M6JNATEN",
@@ -75,13 +75,13 @@ const produtosData = [
     "Descrição": "Polos Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 219.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 8,
     "135": 17,
     "434": 7,
     "471": 8,
     "675": 9,
-    "Obs": 219.99
+    "Obs": NaN
   },
   {
     "ID_produto": "4AU6HKGEN",
@@ -89,13 +89,13 @@ const produtosData = [
     "Descrição": "Regatas Malha Com Elastano Fem",
     "Genero": "Feminino",
     "Preço_original": 139.99,
-    "Promoçao": 79.99,
+    "Promoçao": NaN,
     "134": 9,
     "135": 9,
     "434": 12,
     "471": 12,
     "675": 12,
-    "Obs": 139.99
+    "Obs": NaN
   },
   {
     "ID_produto": "4DJT17QEN",
@@ -131,13 +131,13 @@ const produtosData = [
     "Descrição": "Blusas Malha Com Elastano Fem",
     "Genero": "Feminino",
     "Preço_original": 179.99,
-    "Promoçao": 99.99,
+    "Promoçao": NaN,
     "134": 23,
     "135": 29,
     "434": 19,
     "471": 19,
     "675": 17,
-    "Obs": 179.99
+    "Obs": NaN
   },
   {
     "ID_produto": "4KFBN10EN",
@@ -145,13 +145,13 @@ const produtosData = [
     "Descrição": "Camisetas Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 139.99,
-    "Promoçao": 89.99,
+    "Promoçao": NaN,
     "134": 8,
     "135": 5,
     "434": 12,
     "471": 6,
     "675": 8,
-    "Obs": 139.99
+    "Obs": NaN
   },
   {
     "ID_produto": "H9MU1ASN",
@@ -159,13 +159,13 @@ const produtosData = [
     "Descrição": "Calcas Jeans Jeans C Elastano Fem",
     "Genero": "Feminino",
     "Preço_original": 239.99,
-    "Promoçao": 149.99,
+    "Promoçao": NaN,
     "134": 22,
     "135": 11,
     "434": 14,
     "471": 9,
     "675": 21,
-    "Obs": 239.99
+    "Obs": NaN
   },
   {
     "ID_produto": "HCB61CSN",
@@ -201,13 +201,13 @@ const produtosData = [
     "Descrição": "Calcas Pesado Fem",
     "Genero": "Feminino",
     "Preço_original": 219.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 13,
     "135": 11,
     "434": 8,
     "471": 16,
     "675": 7,
-    "Obs": 219.99
+    "Obs": NaN
   },
   {
     "ID_produto": "K6DHN10SI",
@@ -285,13 +285,13 @@ const produtosData = [
     "Descrição": "Camisetas Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 259.99,
-    "Promoçao": 149.99,
+    "Promoçao": NaN,
     "134": 5,
     "135": 14,
     "434": 14,
     "471": 9,
     "675": 12,
-    "Obs": 259.99
+    "Obs": NaN
   },
   {
     "ID_produto": "0201A0LEN",
@@ -411,13 +411,13 @@ const produtosData = [
     "Descrição": "Polos Moletom Fem",
     "Genero": "Feminino",
     "Preço_original": 219.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 7,
     "135": 5,
     "434": 4,
     "471": 7,
     "675": 8,
-    "Obs": 219.99
+    "Obs": NaN
   },
   {
     "ID_produto": "4KFBAX7EN",
@@ -467,13 +467,13 @@ const produtosData = [
     "Descrição": "Blusas Linho Fem",
     "Genero": "Feminino",
     "Preço_original": 159.99,
-    "Promoçao": 99.99,
+    "Promoçao": NaN,
     "134": 17,
     "135": 3,
     "434": 5,
     "471": 12,
     "675": 8,
-    "Obs": 159.99
+    "Obs": NaN
   },
   {
     "ID_produto": "K6CYRWVSI",
@@ -481,13 +481,13 @@ const produtosData = [
     "Descrição": "Calcas Pesado Fem",
     "Genero": "Feminino",
     "Preço_original": 219.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 10,
     "135": 7,
     "434": 2,
     "471": 11,
     "675": 6,
-    "Obs": 219.99
+    "Obs": NaN
   },
   {
     "ID_produto": "K6ELN10SI",
@@ -495,13 +495,13 @@ const produtosData = [
     "Descrição": "Regatas Peachtouch Fem",
     "Genero": "Feminino",
     "Preço_original": 159.99,
-    "Promoçao": 89.99,
+    "Promoçao": NaN,
     "134": 4,
     "135": 9,
     "434": 13,
     "471": 19,
     "675": 12,
-    "Obs": 159.99
+    "Obs": NaN
   },
   {
     "ID_produto": "KCDM1CSN",
@@ -523,13 +523,13 @@ const produtosData = [
     "Descrição": "Jaquetas Tecido Plano Masc",
     "Genero": "Masculino",
     "Preço_original": 319.99,
-    "Promoçao": 179.99,
+    "Promoçao": NaN,
     "134": 4,
     "135": 12,
     "434": 6,
     "471": 5,
     "675": 14,
-    "Obs": 319.99
+    "Obs": NaN
   },
   {
     "ID_produto": "LZ32HMJSI",
@@ -537,13 +537,13 @@ const produtosData = [
     "Descrição": "Shorts Sarja Masc",
     "Genero": "Masculino",
     "Preço_original": 159.99,
-    "Promoçao": 99.99,
+    "Promoçao": NaN,
     "134": 9,
     "135": 2,
     "434": 5,
     "471": 7,
     "675": 17,
-    "Obs": 159.99
+    "Obs": NaN
   },
   {
     "ID_produto": "LZ82HNBSI",
@@ -551,13 +551,13 @@ const produtosData = [
     "Descrição": "Camisetas Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 139.99,
-    "Promoçao": 79.99,
+    "Promoçao": NaN,
     "134": 7,
     "135": 0,
     "434": 10,
     "471": 10,
     "675": 11,
-    "Obs": 139.99
+    "Obs": NaN
   },
   {
     "ID_produto": "LZ8ZHLESI",
@@ -593,13 +593,13 @@ const produtosData = [
     "Descrição": "Vestidos Binada Fem",
     "Genero": "Feminino",
     "Preço_original": 269.99,
-    "Promoçao": 189.99,
+    "Promoçao": NaN,
     "134": 19,
     "135": 17,
     "434": 18,
     "471": 15,
     "675": 15,
-    "Obs": 269.99
+    "Obs": NaN
   },
   {
     "ID_produto": "4AUWN10EN",
@@ -635,13 +635,13 @@ const produtosData = [
     "Descrição": "Polos Ribana Fem",
     "Genero": "Feminino",
     "Preço_original": 179.99,
-    "Promoçao": 99.99,
+    "Promoçao": NaN,
     "134": 11,
     "135": 4,
     "434": 0,
     "471": 10,
     "675": 8,
-    "Obs": 159.99
+    "Obs": NaN
   },
   {
     "ID_produto": "4HB5KSAEN",
@@ -649,13 +649,13 @@ const produtosData = [
     "Descrição": "Camisetas Meia Malha Fem",
     "Genero": "Feminino",
     "Preço_original": 99.99,
-    "Promoçao": 49.99,
+    "Promoçao": NaN,
     "134": 11,
     "135": 8,
     "434": 11,
     "471": 10,
     "675": 9,
-    "Obs": 99.99
+    "Obs": NaN
   },
   {
     "ID_produto": "K5AGW05SI",
@@ -901,13 +901,13 @@ const produtosData = [
     "Descrição": "Polos Leve Fem",
     "Genero": "Feminino",
     "Preço_original": 179.99,
-    "Promoçao": NaN,
+    "Promoçao": 109.99,
     "134": 4,
     "135": 4,
     "434": 8,
     "471": 9,
     "675": 5,
-    "Obs": NaN
+    "Obs": 179.99
   },
   {
     "ID_produto": "K6RP8KSI",
@@ -929,13 +929,13 @@ const produtosData = [
     "Descrição": "Camisas Tecido Plano Masc",
     "Genero": "Masculino",
     "Preço_original": 269.99,
-    "Promoçao": 149.99,
+    "Promoçao": NaN,
     "134": 2,
     "135": 4,
     "434": 9,
     "471": 4,
     "675": 10,
-    "Obs": 269.99
+    "Obs": NaN
   },
   {
     "ID_produto": "KHYN1ASN",
@@ -943,13 +943,13 @@ const produtosData = [
     "Descrição": "Vestidos Peachtouch Fem",
     "Genero": "Feminino",
     "Preço_original": 239.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 1,
     "135": 19,
     "434": 11,
     "471": 4,
     "675": -2,
-    "Obs": 239.99
+    "Obs": NaN
   },
   {
     "ID_produto": "LZDJ1CSI",
@@ -999,13 +999,13 @@ const produtosData = [
     "Descrição": "Vestidos Ribana Fem",
     "Genero": "Feminino",
     "Preço_original": 219.99,
-    "Promoçao": NaN,
+    "Promoçao": 129.99,
     "134": 0,
     "135": 23,
     "434": 2,
     "471": 0,
     "675": 0,
-    "Obs": NaN
+    "Obs": 219.99
   },
   {
     "ID_produto": "53HKNMCEN",
@@ -1013,13 +1013,13 @@ const produtosData = [
     "Descrição": "Polos Ribana Fem",
     "Genero": "Feminino",
     "Preço_original": 119.99,
-    "Promoçao": NaN,
+    "Promoçao": 69.99,
     "134": 0,
     "135": 12,
     "434": 0,
     "471": 0,
     "675": 12,
-    "Obs": NaN
+    "Obs": 119.99
   },
   {
     "ID_produto": "HD3J1ASN",
@@ -1069,13 +1069,13 @@ const produtosData = [
     "Descrição": "Vestidos Peachtouch Fem",
     "Genero": "Feminino",
     "Preço_original": 329.99,
-    "Promoçao": 219.99,
+    "Promoçao": NaN,
     "134": 3,
     "135": 12,
     "434": 0,
     "471": 0,
     "675": 0,
-    "Obs": 329.99
+    "Obs": NaN
   },
   {
     "ID_produto": "K6VZHJVSI",
@@ -1153,13 +1153,13 @@ const produtosData = [
     "Descrição": "Camisas Jeans Masc- apenas no shop Campo Grande",
     "Genero": "Masculino",
     "Preço_original": 239.99,
-    "Promoçao": 119.99,
+    "Promoçao": NaN,
     "134": 0,
     "135": 8,
     "434": 0,
     "471": 0,
     "675": 0,
-    "Obs": 239.99
+    "Obs": NaN
   },
   {
     "ID_produto": "0299A53EN",
@@ -1265,13 +1265,13 @@ const produtosData = [
     "Descrição": "Camisetas Malha Fem",
     "Genero": "Feminino",
     "Preço_original": 99.99,
-    "Promoçao": 59.99,
+    "Promoçao": NaN,
     "134": 0,
     "135": 19,
     "434": 0,
     "471": 0,
     "675": 10,
-    "Obs": 99.99
+    "Obs": NaN
   },
   {
     "ID_produto": "KG2X1FSI",
@@ -1321,13 +1321,13 @@ const produtosData = [
     "Descrição": "Calcas Jeans Jeans Algodao Fem",
     "Genero": "Feminino",
     "Preço_original": 199.99,
-    "Promoçao": 119.99,
+    "Promoçao": NaN,
     "134": 1,
     "135": 19,
     "434": 7,
     "471": 20,
     "675": 12,
-    "Obs": 199.99
+    "Obs": NaN
   },
   {
     "ID_produto": "LZ7BHMJSI",
@@ -1391,13 +1391,13 @@ const produtosData = [
     "Descrição": "Calcas Jeans Jeans Algodao Fem",
     "Genero": "Feminino",
     "Preço_original": 269.99,
-    "Promoçao": 149.99,
+    "Promoçao": NaN,
     "134": 5,
     "135": 9,
     "434": 7,
     "471": 12,
     "675": 12,
-    "Obs": 269.99
+    "Obs": NaN
   },
   {
     "ID_produto": "0B5DN10EN",
@@ -1447,13 +1447,13 @@ const produtosData = [
     "Descrição": "Camisetas Meia Malha Fem",
     "Genero": "Feminino",
     "Preço_original": 79.99,
-    "Promoçao": 39.99,
+    "Promoçao": NaN,
     "134": 5,
     "135": 6,
     "434": 9,
     "471": 14,
     "675": 10,
-    "Obs": 79.99
+    "Obs": NaN
   },
   {
     "ID_produto": "4AP7RX8EN",
@@ -1489,13 +1489,13 @@ const produtosData = [
     "Descrição": "Polos Leve Fem",
     "Genero": "Feminino",
     "Preço_original": 219.99,
-    "Promoçao": NaN,
+    "Promoçao": 129.99,
     "134": 18,
     "135": 2,
     "434": 16,
     "471": 14,
     "675": 17,
-    "Obs": NaN
+    "Obs": 219.99
   },
   {
     "ID_produto": "HFH6YX8SN",
@@ -1559,13 +1559,13 @@ const produtosData = [
     "Descrição": "Calcas Linho Fem",
     "Genero": "Feminino",
     "Preço_original": 239.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 1,
     "135": 5,
     "434": 11,
     "471": 12,
     "675": 7,
-    "Obs": 239.99
+    "Obs": NaN
   },
   {
     "ID_produto": "K0VUAX7SI",
@@ -1643,7 +1643,7 @@ const produtosData = [
     "Descrição": "Tops Malha Fem- apenas no shop Campo Grande",
     "Genero": "Feminino",
     "Preço_original": 159.99,
-    "Promoçao": 89.99,
+    "Promoçao": NaN,
     "134": 0,
     "135": 10,
     "434": 0,
@@ -1671,13 +1671,13 @@ const produtosData = [
     "Descrição": "Vestidos Tricoline Fem",
     "Genero": "Feminino",
     "Preço_original": 269.99,
-    "Promoçao": 149.99,
+    "Promoçao": NaN,
     "134": 7,
     "135": 11,
     "434": 6,
     "471": 7,
     "675": 6,
-    "Obs": 269.99
+    "Obs": NaN
   },
   {
     "ID_produto": "4H1NN10EN",
@@ -1699,13 +1699,13 @@ const produtosData = [
     "Descrição": "Calcas Tecido Plano Masc",
     "Genero": "Masculino",
     "Preço_original": 199.99,
-    "Promoçao": 109.99,
+    "Promoçao": NaN,
     "134": 13,
     "135": 17,
     "434": 10,
     "471": 1,
     "675": 8,
-    "Obs": 199.99
+    "Obs": NaN
   },
   {
     "ID_produto": "KTVG4ASI",
@@ -1853,13 +1853,13 @@ const produtosData = [
     "Descrição": "Calcas Sarja Masc",
     "Genero": "Masculino",
     "Preço_original": 199.99,
-    "Promoçao": 119.99,
+    "Promoçao": NaN,
     "134": 8,
     "135": 26,
     "434": 8,
     "471": 8,
     "675": 9,
-    "Obs": 199.99
+    "Obs": NaN
   },
   {
     "ID_produto": "KTNYNATSI",
@@ -1881,13 +1881,13 @@ const produtosData = [
     "Descrição": "Camisetas Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 239.99,
-    "Promoçao": 149.99,
+    "Promoçao": NaN,
     "134": 27,
     "135": 12,
     "434": 13,
     "471": 12,
     "675": 18,
-    "Obs": 239.99
+    "Obs": NaN
   },
   {
     "ID_produto": "4AL6M2HEN",
@@ -1993,13 +1993,13 @@ const produtosData = [
     "Descrição": "Cintos Nao Textil Masc",
     "Genero": "Masculino",
     "Preço_original": 119.99,
-    "Promoçao": 69.99,
+    "Promoçao": NaN,
     "134": 8,
     "135": 18,
     "434": 8,
     "471": 0,
     "675": 13,
-    "Obs": 119.99
+    "Obs": NaN
   },
   {
     "ID_produto": "KB9F1BSN",
@@ -2007,13 +2007,13 @@ const produtosData = [
     "Descrição": "Cintos Nao Textil Masc",
     "Genero": "Masculino",
     "Preço_original": 119.99,
-    "Promoçao": 69.99,
+    "Promoçao": NaN,
     "134": 5,
     "135": 1,
     "434": 9,
     "471": 1,
     "675": 12,
-    "Obs": 119.99
+    "Obs": NaN
   },
   {
     "ID_produto": "KGA71BSN",
@@ -2203,13 +2203,13 @@ const produtosData = [
     "Descrição": "Camisetas Pique Masc",
     "Genero": "Masculino",
     "Preço_original": 179.99,
-    "Promoçao": 99.99,
+    "Promoçao": NaN,
     "134": 5,
     "135": 17,
     "434": 5,
     "471": 2,
     "675": 10,
-    "Obs": 179.99
+    "Obs": NaN
   },
   {
     "ID_produto": "4KB3HJZEN",
@@ -2217,13 +2217,13 @@ const produtosData = [
     "Descrição": "Camisetas Pique Masc",
     "Genero": "Masculino",
     "Preço_original": 179.98999999999995,
-    "Promoçao": 99.99,
+    "Promoçao": NaN,
     "134": 17,
     "135": 124,
     "434": 14,
     "471": 6,
     "675": 14,
-    "Obs": 179.99
+    "Obs": NaN
   },
   {
     "ID_produto": "LZ7BN10SI",
@@ -2413,13 +2413,13 @@ const produtosData = [
     "Descrição": "Vestidos Peachtouch Fem",
     "Genero": "Feminino",
     "Preço_original": 239.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 8,
     "135": 16,
     "434": 16,
     "471": 12,
     "675": 12,
-    "Obs": 239.99
+    "Obs": NaN
   },
   {
     "ID_produto": "KMD2RX8SI",
@@ -2469,13 +2469,13 @@ const produtosData = [
     "Descrição": "Pijamas Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 139.99,
-    "Promoçao": 79.99,
+    "Promoçao": NaN,
     "134": 9,
     "135": 0,
     "434": 7,
     "471": 11,
     "675": 3,
-    "Obs": 139.99
+    "Obs": NaN
   },
   {
     "ID_produto": "7CWQAXTEN",
@@ -2609,13 +2609,13 @@ const produtosData = [
     "Descrição": "Saias Poliester Fem",
     "Genero": "Feminino",
     "Preço_original": 219.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 7,
     "135": 16,
     "434": 6,
     "471": 8,
     "675": 8,
-    "Obs": 219.99
+    "Obs": NaN
   },
   {
     "ID_produto": "H9FL1CSN",
@@ -2637,13 +2637,13 @@ const produtosData = [
     "Descrição": "Calcas Jeans Jeans C Elastano Fem",
     "Genero": "Feminino",
     "Preço_original": 199.99,
-    "Promoçao": 119.99,
+    "Promoçao": NaN,
     "134": 58,
     "135": 40,
     "434": 0,
     "471": 8,
     "675": -3,
-    "Obs": 199.99
+    "Obs": NaN
   },
   {
     "ID_produto": "H9FK1CSN",
@@ -2665,13 +2665,13 @@ const produtosData = [
     "Descrição": "Calcas Jeans Masc",
     "Genero": "Masculino",
     "Preço_original": 269.99,
-    "Promoçao": 139.99,
+    "Promoçao": NaN,
     "134": 26,
     "135": 12,
     "434": 17,
     "471": 28,
     "675": 22,
-    "Obs": 269.99
+    "Obs": NaN
   },
   {
     "ID_produto": "0241EACEN",
@@ -2791,13 +2791,13 @@ const produtosData = [
     "Descrição": "Shorts Peachtouch Fem",
     "Genero": "Feminino",
     "Preço_original": 239.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 7,
     "135": 0,
     "434": 5,
     "471": 4,
     "675": 16,
-    "Obs": 239.99
+    "Obs": NaN
   },
   {
     "ID_produto": "KCFRAX7SN",
@@ -2833,13 +2833,13 @@ const produtosData = [
     "Descrição": "Camisetas Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 79.99,
-    "Promoçao": 39.99,
+    "Promoçao": NaN,
     "134": 0,
     "135": 0,
     "434": 0,
     "471": 57,
     "675": 0,
-    "Obs": 79.99
+    "Obs": NaN
   },
   {
     "ID_produto": "K5AP1ZSN",
