@@ -5,13 +5,13 @@ const produtosData = [
     "Descrição": "Camisetas Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 69.99,
-    "Promoçao": NaN,
+    "Promoçao": 34.99,
     "134": 9,
     "135": 19,
     "434": 31,
     "471": 26,
     "675": 22,
-    "Obs": NaN
+    "Obs": 69.99
   },
   {
     "ID_produto": "026XN0A00S",
@@ -25,7 +25,7 @@ const produtosData = [
     "434": 22,
     "471": 11,
     "675": 21,
-    "Obs": NaN
+    "Obs": 89.99
   },
   {
     "ID_produto": "053UAX7EN",
@@ -67,7 +67,7 @@ const produtosData = [
     "434": 14,
     "471": 11,
     "675": 10,
-    "Obs": NaN
+    "Obs": 169.99
   },
   {
     "ID_produto": "3MCJ1BEN",
@@ -103,13 +103,13 @@ const produtosData = [
     "Descrição": "Blusas Meia Malha Fem",
     "Genero": "Feminino",
     "Preço_original": 99.99,
-    "Promoçao": NaN,
+    "Promoçao": 59.99,
     "134": 8,
     "135": 14,
     "434": 11,
     "471": 7,
     "675": 12,
-    "Obs": NaN
+    "Obs": 99.99
   },
   {
     "ID_produto": "4H7C1AEN",
@@ -215,13 +215,13 @@ const produtosData = [
     "Descrição": "Regatas Peachtouch Fem",
     "Genero": "Feminino",
     "Preço_original": 159.99,
-    "Promoçao": NaN,
+    "Promoçao": 79.99,
     "134": 21,
     "135": 43,
     "434": 17,
     "471": 23,
     "675": 28,
-    "Obs": NaN
+    "Obs": 159.99
   },
   {
     "ID_produto": "K6HC2PSI",
@@ -299,13 +299,13 @@ const produtosData = [
     "Descrição": "Camisetas Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 69.99,
-    "Promoçao": NaN,
+    "Promoçao": 54.99,
     "134": 3,
     "135": 6,
     "434": 0,
     "471": 11,
     "675": 12,
-    "Obs": NaN
+    "Obs": 69.99
   },
   {
     "ID_produto": "022DN0A00S",
@@ -669,7 +669,7 @@ const produtosData = [
     "434": 11,
     "471": 10,
     "675": 8,
-    "Obs": NaN
+    "Obs": 129.99
   },
   {
     "ID_produto": "K5CX11CSI",
@@ -879,7 +879,7 @@ const produtosData = [
     "434": 9,
     "471": 7,
     "675": 6,
-    "Obs": NaN
+    "Obs": 159.99
   },
   {
     "ID_produto": "K4FL11DSI",
@@ -901,7 +901,7 @@ const produtosData = [
     "Descrição": "Polos Leve Fem",
     "Genero": "Feminino",
     "Preço_original": 179.99,
-    "Promoçao": 109.99,
+    "Promoçao": NaN,
     "134": 4,
     "135": 4,
     "434": 8,
@@ -999,7 +999,7 @@ const produtosData = [
     "Descrição": "Vestidos Ribana Fem",
     "Genero": "Feminino",
     "Preço_original": 219.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 0,
     "135": 23,
     "434": 2,
@@ -1013,7 +1013,7 @@ const produtosData = [
     "Descrição": "Polos Ribana Fem",
     "Genero": "Feminino",
     "Preço_original": 119.99,
-    "Promoçao": 69.99,
+    "Promoçao": NaN,
     "134": 0,
     "135": 12,
     "434": 0,
@@ -1167,13 +1167,13 @@ const produtosData = [
     "Descrição": "Camisetas Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 59.99,
-    "Promoçao": NaN,
+    "Promoçao": 39.99,
     "134": 2,
     "135": 10,
     "434": 7,
     "471": 7,
     "675": 17,
-    "Obs": NaN
+    "Obs": 59.99
   },
   {
     "ID_produto": "3MBDNMCEN",
@@ -1489,7 +1489,7 @@ const produtosData = [
     "Descrição": "Polos Leve Fem",
     "Genero": "Feminino",
     "Preço_original": 219.99,
-    "Promoçao": 129.99,
+    "Promoçao": NaN,
     "134": 18,
     "135": 2,
     "434": 16,
@@ -1503,13 +1503,13 @@ const produtosData = [
     "Descrição": "Blusas Viscose Fem",
     "Genero": "Feminino",
     "Preço_original": 179.99,
-    "Promoçao": NaN,
+    "Promoçao": 89.99,
     "134": 29,
     "135": 3,
     "434": 20,
     "471": 19,
     "675": 5,
-    "Obs": NaN
+    "Obs": 179.99
   },
   {
     "ID_produto": "HFH6N10EN",
@@ -1517,13 +1517,13 @@ const produtosData = [
     "Descrição": "Blusas Viscose Fem",
     "Genero": "Feminino",
     "Preço_original": 179.99,
-    "Promoçao": NaN,
+    "Promoçao": 89.99,
     "134": 29,
     "135": 74,
     "434": 10,
     "471": 14,
     "675": 13,
-    "Obs": NaN
+    "Obs": 179.99
   },
   {
     "ID_produto": "K6CL7VSI",
@@ -1643,7 +1643,7 @@ const produtosData = [
     "Descrição": "Tops Malha Fem- apenas no shop Campo Grande",
     "Genero": "Feminino",
     "Preço_original": 159.99,
-    "Promoçao": NaN,
+    "Promoçao": 89.99,
     "134": 0,
     "135": 10,
     "434": 0,
@@ -1685,13 +1685,13 @@ const produtosData = [
     "Descrição": "Camisetas Meia Malha Fem",
     "Genero": "Feminino",
     "Preço_original": 99.99,
-    "Promoçao": NaN,
+    "Promoçao": 59.99,
     "134": 5,
     "135": 11,
     "434": 3,
     "471": 11,
     "675": 7,
-    "Obs": NaN
+    "Obs": 99.99
   },
   {
     "ID_produto": "LZCF1BSI",
@@ -1803,7 +1803,7 @@ const produtosData = [
     "434": 4,
     "471": 13,
     "675": 17,
-    "Obs": NaN
+    "Obs": 259.99
   },
   {
     "ID_produto": "H1MV2DSN",
@@ -2147,13 +2147,13 @@ const produtosData = [
     "Descrição": "Camisetas Malha Com Elastano Fem",
     "Genero": "Feminino",
     "Preço_original": 89.99,
-    "Promoçao": NaN,
+    "Promoçao": 44.99,
     "134": 4,
     "135": 27,
     "434": 29,
     "471": 2,
     "675": 28,
-    "Obs": NaN
+    "Obs": 89.99
   },
   {
     "ID_produto": "4F8727VEN",
@@ -2189,13 +2189,13 @@ const produtosData = [
     "Descrição": "Camisetas Interlok Fem",
     "Genero": "Feminino",
     "Preço_original": 99.99,
-    "Promoçao": NaN,
+    "Promoçao": 59.99,
     "134": 3,
     "135": 1,
     "434": 15,
     "471": 15,
     "675": 11,
-    "Obs": NaN
+    "Obs": 99.99
   },
   {
     "ID_produto": "4KB3H26EN",
@@ -2679,13 +2679,13 @@ const produtosData = [
     "Descrição": "Camisetas Meia Malha Fem",
     "Genero": "Feminino",
     "Preço_original": 69.99,
-    "Promoçao": NaN,
+    "Promoçao": 54.99,
     "134": 1,
     "135": 3,
     "434": 2,
     "471": 5,
     "675": 9,
-    "Obs": NaN
+    "Obs": 69.99
   },
   {
     "ID_produto": "0241LNHEN",
@@ -2693,13 +2693,13 @@ const produtosData = [
     "Descrição": "Camisetas Meia Malha Fem",
     "Genero": "Feminino",
     "Preço_original": 79.99,
-    "Promoçao": NaN,
+    "Promoçao": 54.99,
     "134": 0,
     "135": 0,
     "434": 13,
     "471": 0,
     "675": 2,
-    "Obs": NaN
+    "Obs": 69.99
   },
   {
     "ID_produto": "4AKMNM2EN",
@@ -2727,7 +2727,7 @@ const produtosData = [
     "434": 18,
     "471": 2,
     "675": 7,
-    "Obs": NaN
+    "Obs": 69.99
   },
   {
     "ID_produto": "4EZVNMCEN",
