@@ -1,17 +1,703 @@
 const produtosData = [
   {
+    "ID_produto": "4HCX1CEN",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Meia Malha Fem",
+    "Genero": "Feminino",
+    "Preço_original": 89.99,
+    "Promoçao": NaN,
+    "134": 32,
+    "135": 28,
+    "434": 0,
+    "471": 0,
+    "675": 15,
+    "Obs": 3
+  },
+  {
+    "ID_produto": "HCHC1ASN",
+    "Produto": "Shorts",
+    "Descrição": "Shorts Jeans Jeans Algodao Fem",
+    "Genero": "Feminino",
+    "Preço_original": 219.99,
+    "Promoçao": NaN,
+    "134": 25,
+    "135": 25,
+    "434": 10,
+    "471": 9,
+    "675": 10,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "K63DNMCSI",
+    "Produto": "Shorts",
+    "Descrição": "Shorts Peachtouch Fem",
+    "Genero": "Feminino",
+    "Preço_original": 219.99,
+    "Promoçao": NaN,
+    "134": 22,
+    "135": 32,
+    "434": 15,
+    "471": 18,
+    "675": 19,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "0BFJN10EN",
+    "Produto": "Vestidos",
+    "Descrição": "Vestidos Malha Com Elastano Fem- apenas no shop Campo Grande",
+    "Genero": "Feminino",
+    "Preço_original": 219.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 27,
+    "434": 0,
+    "471": 0,
+    "675": 0,
+    "Obs": 1
+  },
+  {
+    "ID_produto": "46FPKSAEN",
+    "Produto": "Kits",
+    "Descrição": "Kits Meia Malha Fem",
+    "Genero": "Feminino",
+    "Preço_original": 99.99,
+    "Promoçao": NaN,
+    "134": 13,
+    "135": 30,
+    "434": 13,
+    "471": 12,
+    "675": 15,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "4AUYHNJEN",
+    "Produto": "Regatas",
+    "Descrição": "Regatas Malha Com Elastano Fem",
+    "Genero": "Feminino",
+    "Preço_original": 99.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 46,
+    "434": 36,
+    "471": 36,
+    "675": 0,
+    "Obs": 3
+  },
+  {
+    "ID_produto": "4AW5NM2EN",
+    "Produto": "Regatas",
+    "Descrição": "Regatas Ribana Fem",
+    "Genero": "Feminino",
+    "Preço_original": 139.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 37,
+    "434": 18,
+    "471": 16,
+    "675": 10,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "4H5H1YEN",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Meia Malha Fem- apenas no shop Campo Grande",
+    "Genero": "Feminino",
+    "Preço_original": 149.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 20,
+    "434": 0,
+    "471": 0,
+    "675": 0,
+    "Obs": 1
+  },
+  {
+    "ID_produto": "4HCP1REN",
+    "Produto": "Blusas",
+    "Descrição": "Blusas Meia Malha Fem",
+    "Genero": "Feminino",
+    "Preço_original": 99.99,
+    "Promoçao": NaN,
+    "134": 7,
+    "135": 23,
+    "434": 7,
+    "471": 7,
+    "675": 7,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "4HDFNM2EN",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Ribana Fem",
+    "Genero": "Feminino",
+    "Preço_original": 129.99,
+    "Promoçao": NaN,
+    "134": 12,
+    "135": 37,
+    "434": 11,
+    "471": 15,
+    "675": 12,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "7D2T1BEN",
+    "Produto": "Pijamas",
+    "Descrição": "Pijamas Malha Fem",
+    "Genero": "Feminino",
+    "Preço_original": 119.99,
+    "Promoçao": NaN,
+    "134": 8,
+    "135": 24,
+    "434": 7,
+    "471": 7,
+    "675": 4,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "7D2V1BEN",
+    "Produto": "Camisolas",
+    "Descrição": "Camisolas Malha Fem- apenas no shop Campo Grande",
+    "Genero": "Feminino",
+    "Preço_original": 99.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 23,
+    "434": 0,
+    "471": 0,
+    "675": 0,
+    "Obs": 1
+  },
+  {
+    "ID_produto": "H9VMN10SN",
+    "Produto": "Calcas",
+    "Descrição": "Calcas Sarja C Elastano Fem",
+    "Genero": "Feminino",
+    "Preço_original": 249.99,
+    "Promoçao": NaN,
+    "134": 12,
+    "135": 26,
+    "434": 11,
+    "471": 11,
+    "675": 0,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "HCGU1BSN",
+    "Produto": "Shorts",
+    "Descrição": "Shorts Jeans Jeans Algodao Fem",
+    "Genero": "Feminino",
+    "Preço_original": 199.99,
+    "Promoçao": NaN,
+    "134": 10,
+    "135": 24,
+    "434": 13,
+    "471": 25,
+    "675": 20,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "HCGW1ASN",
+    "Produto": "Shorts",
+    "Descrição": "Shorts Jeans Jeans C Elastano Fem",
+    "Genero": "Feminino",
+    "Preço_original": 199.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 45,
+    "434": 10,
+    "471": 11,
+    "675": 9,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "K63F1ASI",
+    "Produto": "Camisas",
+    "Descrição": "Camisas Viscose Fem",
+    "Genero": "Feminino",
+    "Preço_original": 179.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 22,
+    "434": 7,
+    "471": -2,
+    "675": 9,
+    "Obs": 3
+  },
+  {
+    "ID_produto": "K6UNA68SI",
+    "Produto": "Regatas",
+    "Descrição": "Regatas Linho Fem",
+    "Genero": "Feminino",
+    "Preço_original": 159.99,
+    "Promoçao": NaN,
+    "134": 8,
+    "135": 24,
+    "434": 20,
+    "471": 13,
+    "675": 6,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "K6X61ASI",
+    "Produto": "Regatas",
+    "Descrição": "Regatas Linho Fem",
+    "Genero": "Feminino",
+    "Preço_original": 169.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 32,
+    "434": 9,
+    "471": 10,
+    "675": 10,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "K6Z42PSI",
+    "Produto": "Camisas",
+    "Descrição": "Camisas Laise Fem",
+    "Genero": "Feminino",
+    "Preço_original": 369.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 27,
+    "434": 9,
+    "471": 8,
+    "675": 8,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "K79AN10SI",
+    "Produto": "Vestidos",
+    "Descrição": "Vestidos Peachtouch Fem",
+    "Genero": "Feminino",
+    "Preço_original": 199.99,
+    "Promoçao": NaN,
+    "134": 10,
+    "135": 30,
+    "434": 13,
+    "471": 14,
+    "675": 10,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "KC731DSI",
+    "Produto": "Calcinhas",
+    "Descrição": "Calcinhas Malha Fem- apenas no shop Campo Grande",
+    "Genero": "Feminino",
+    "Preço_original": 79.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 20,
+    "434": 0,
+    "471": 0,
+    "675": 0,
+    "Obs": 1
+  },
+  {
+    "ID_produto": "KCHJ1DSI",
+    "Produto": "Calcinhas",
+    "Descrição": "Calcinhas Malha Fem- apenas no shop Campo Grande",
+    "Genero": "Feminino",
+    "Preço_original": 69.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 20,
+    "434": 0,
+    "471": 0,
+    "675": 0,
+    "Obs": 1
+  },
+  {
+    "ID_produto": "KCHM1ASI",
+    "Produto": "Calcinhas",
+    "Descrição": "Calcinhas Malha Fem",
+    "Genero": "Feminino",
+    "Preço_original": 59.99,
+    "Promoçao": NaN,
+    "134": 19,
+    "135": 35,
+    "434": 10,
+    "471": 10,
+    "675": 0,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "KM0F1BSI",
+    "Produto": "Kits",
+    "Descrição": "Kits Textil Fem",
+    "Genero": "Feminino",
+    "Preço_original": 89.99,
+    "Promoçao": NaN,
+    "134": 16,
+    "135": 22,
+    "434": 14,
+    "471": 14,
+    "675": 16,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "0BGP1CEN",
+    "Produto": "Vestidos",
+    "Descrição": "Vestidos Malha Com Elastano Fem",
+    "Genero": "Feminino",
+    "Preço_original": 139.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 18,
+    "434": 23,
+    "471": 22,
+    "675": 22,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "4HD6NMCEN",
+    "Produto": "Polos",
+    "Descrição": "Polos Texturizado Fem",
+    "Genero": "Feminino",
+    "Preço_original": 149.99,
+    "Promoçao": NaN,
+    "134": 18,
+    "135": 8,
+    "434": 20,
+    "471": 20,
+    "675": 20,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "4KGM1DEN",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 99.99,
+    "Promoçao": NaN,
+    "134": 26,
+    "135": 29,
+    "434": 22,
+    "471": 15,
+    "675": 21,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "HD2U1CSN",
+    "Produto": "Calcas",
+    "Descrição": "Calcas Jeans Masc",
+    "Genero": "Masculino",
+    "Preço_original": 269.99,
+    "Promoçao": NaN,
+    "134": 23,
+    "135": 24,
+    "434": 25,
+    "471": 24,
+    "675": 16,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "4KFMAX7SN",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 149.99,
+    "Promoçao": NaN,
+    "134": 1,
+    "135": 25,
+    "434": 2,
+    "471": 6,
+    "675": 4,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "4KGYAFPEN",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 99.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 40,
+    "434": 16,
+    "471": 17,
+    "675": 13,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "4KHKAX7EN",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 99.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 31,
+    "434": 16,
+    "471": 15,
+    "675": 17,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "HD3G1ASN",
+    "Produto": "Calcas",
+    "Descrição": "Calcas Jeans Masc",
+    "Genero": "Masculino",
+    "Preço_original": 269.99,
+    "Promoçao": NaN,
+    "134": 8,
+    "135": 25,
+    "434": 9,
+    "471": 11,
+    "675": 9,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "LZJ71BSI",
+    "Produto": "Calcas",
+    "Descrição": "Calcas Malha Masc- apenas no shop Campo Grande",
+    "Genero": "Masculino",
+    "Preço_original": 299.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 20,
+    "434": 0,
+    "471": 0,
+    "675": 0,
+    "Obs": 1
+  },
+  {
+    "ID_produto": "LZLFA5HSI",
+    "Produto": "Shorts",
+    "Descrição": "Shorts Tecido Plano Masc",
+    "Genero": "Masculino",
+    "Preço_original": 159.99,
+    "Promoçao": NaN,
+    "134": 10,
+    "135": 41,
+    "434": 14,
+    "471": 14,
+    "675": 13,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "LZLN1CSI",
+    "Produto": "Camisas",
+    "Descrição": "Camisas Linho Masc",
+    "Genero": "Masculino",
+    "Preço_original": 219.99,
+    "Promoçao": NaN,
+    "134": 13,
+    "135": 25,
+    "434": 12,
+    "471": 14,
+    "675": 8,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "LZLP1HSI",
+    "Produto": "Camisas",
+    "Descrição": "Camisas Linho Masc",
+    "Genero": "Masculino",
+    "Preço_original": 239.99,
+    "Promoçao": NaN,
+    "134": 13,
+    "135": 27,
+    "434": 10,
+    "471": 14,
+    "675": 9,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "LZM4HN7SI",
+    "Produto": "Bermudas",
+    "Descrição": "Bermudas Tecido Plano Masc",
+    "Genero": "Masculino",
+    "Preço_original": 199.99,
+    "Promoçao": NaN,
+    "134": 8,
+    "135": 22,
+    "434": 8,
+    "471": 8,
+    "675": 0,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "LZMMW1HSI",
+    "Produto": "Polos",
+    "Descrição": "Polos Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 159.99,
+    "Promoçao": NaN,
+    "134": 16,
+    "135": 27,
+    "434": 16,
+    "471": 16,
+    "675": 13,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "KC48MD3SI",
+    "Produto": "Meias",
+    "Descrição": "Meias Outros Unissex- apenas no shop Campo Grande",
+    "Genero": "Unissex",
+    "Preço_original": 59.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 31,
+    "434": 0,
+    "471": 0,
+    "675": 0,
+    "Obs": 1
+  },
+  {
+    "ID_produto": "4KH6A68EN",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 59.99,
+    "Promoçao": NaN,
+    "134": 0,
+    "135": 84,
+    "434": 7,
+    "471": 21,
+    "675": 11,
+    "Obs": 4
+  },
+  {
+    "ID_produto": "4KHQEAIEN",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 69.99,
+    "Promoçao": NaN,
+    "134": 17,
+    "135": 68,
+    "434": 18,
+    "471": 21,
+    "675": 8,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "4KHQWHBEN",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 69.99,
+    "Promoçao": NaN,
+    "134": 21,
+    "135": 54,
+    "434": 42,
+    "471": 45,
+    "675": 19,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "KGMMHMJSI",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 139.99,
+    "Promoçao": NaN,
+    "134": 39,
+    "135": 24,
+    "434": 21,
+    "471": 53,
+    "675": 28,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "KGMMWLGSI",
+    "Produto": "Camisetas",
+    "Descrição": "Camisetas Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 139.99,
+    "Promoçao": NaN,
+    "134": 24,
+    "135": 21,
+    "434": 22,
+    "471": 34,
+    "675": 21,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "LZJY1BSI",
+    "Produto": "Camisas",
+    "Descrição": "Camisas Tecido Plano Masc",
+    "Genero": "Masculino",
+    "Preço_original": 199.99,
+    "Promoçao": NaN,
+    "134": 17,
+    "135": 16,
+    "434": 22,
+    "471": 22,
+    "675": 24,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "K48RYX3SI",
+    "Produto": "Camisas",
+    "Descrição": "Camisas Tecido Plano Masc",
+    "Genero": "Masculino",
+    "Preço_original": 219.99,
+    "Promoçao": NaN,
+    "134": 20,
+    "135": 30,
+    "434": 25,
+    "471": 20,
+    "675": 12,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "K48R2HSI",
+    "Produto": "Camisas",
+    "Descrição": "Camisas Tecido Plano Masc",
+    "Genero": "Masculino",
+    "Preço_original": 219.99,
+    "Promoçao": NaN,
+    "134": 18,
+    "135": 23,
+    "434": 24,
+    "471": 15,
+    "675": 12,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "7C7RAXTEN",
+    "Produto": "Pijamas",
+    "Descrição": "Pijamas Malha Masc",
+    "Genero": "Masculino",
+    "Preço_original": 219.99,
+    "Promoçao": NaN,
+    "134": 31,
+    "135": 24,
+    "434": 32,
+    "471": 27,
+    "675": 12,
+    "Obs": 5
+  },
+  {
+    "ID_produto": "4AP7L0CEN",
+    "Produto": "Regatas",
+    "Descrição": "Regatas Ribana Fem",
+    "Genero": "Feminino",
+    "Preço_original": 89.99,
+    "Promoçao": NaN,
+    "134": 19,
+    "135": -1,
+    "434": 27,
+    "471": 21,
+    "675": 20,
+    "Obs": 4
+  },
+  {
     "ID_produto": "022BMF3EN",
     "Produto": "Camisetas",
     "Descrição": "Camisetas Malha Masc",
     "Genero": "Masculino",
     "Preço_original": 69.99,
     "Promoçao": 34.99,
-    "134": 9,
-    "135": 19,
-    "434": 31,
-    "471": 26,
-    "675": 22,
-    "Obs": 69.99
+    "134": -1,
+    "135": 33,
+    "434": 23,
+    "471": 29,
+    "675": 35,
+    "Obs": 4
   },
   {
     "ID_produto": "026XN0A00S",
@@ -25,7 +711,7 @@ const produtosData = [
     "434": 22,
     "471": 11,
     "675": 21,
-    "Obs": 89.99
+    "Obs": 5
   },
   {
     "ID_produto": "053UAX7EN",
@@ -34,12 +720,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 159.99,
     "Promoçao": NaN,
-    "134": 6,
+    "134": 5,
     "135": 22,
     "434": 11,
     "471": 7,
     "675": 13,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "3M6JNATEN",
@@ -53,7 +739,7 @@ const produtosData = [
     "434": 7,
     "471": 9,
     "675": 5,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "3M8EHMNSN",
@@ -62,12 +748,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 169.99,
     "Promoçao": NaN,
-    "134": 11,
-    "135": 15,
+    "134": 10,
+    "135": 13,
     "434": 14,
-    "471": 11,
-    "675": 10,
-    "Obs": 169.99
+    "471": 7,
+    "675": 9,
+    "Obs": 5
   },
   {
     "ID_produto": "3MCJ1BEN",
@@ -77,11 +763,11 @@ const produtosData = [
     "Preço_original": 219.99,
     "Promoçao": NaN,
     "134": 8,
-    "135": 17,
+    "135": 15,
     "434": 7,
     "471": 8,
     "675": 9,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4AU6HKGEN",
@@ -90,12 +776,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 139.99,
     "Promoçao": NaN,
-    "134": 9,
-    "135": 9,
-    "434": 12,
+    "134": 6,
+    "135": 4,
+    "434": 10,
     "471": 12,
-    "675": 12,
-    "Obs": NaN
+    "675": 10,
+    "Obs": 5
   },
   {
     "ID_produto": "4DJT17QEN",
@@ -104,12 +790,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 99.99,
     "Promoçao": 59.99,
-    "134": 8,
-    "135": 14,
+    "134": 4,
+    "135": 12,
     "434": 11,
-    "471": 7,
+    "471": 6,
     "675": 12,
-    "Obs": 99.99
+    "Obs": 5
   },
   {
     "ID_produto": "4H7C1AEN",
@@ -118,12 +804,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 139.99,
     "Promoçao": NaN,
-    "134": 12,
-    "135": 16,
-    "434": 5,
-    "471": 6,
-    "675": 9,
-    "Obs": NaN
+    "134": 9,
+    "135": 14,
+    "434": 3,
+    "471": 4,
+    "675": 8,
+    "Obs": 5
   },
   {
     "ID_produto": "4HABAX7EN",
@@ -132,12 +818,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 179.99,
     "Promoçao": NaN,
-    "134": 23,
+    "134": 21,
     "135": 29,
     "434": 19,
-    "471": 19,
-    "675": 17,
-    "Obs": NaN
+    "471": 16,
+    "675": 15,
+    "Obs": 5
   },
   {
     "ID_produto": "4KFBN10EN",
@@ -150,8 +836,8 @@ const produtosData = [
     "135": 5,
     "434": 12,
     "471": 6,
-    "675": 8,
-    "Obs": NaN
+    "675": 5,
+    "Obs": 5
   },
   {
     "ID_produto": "H9MU1ASN",
@@ -160,12 +846,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 239.99,
     "Promoçao": NaN,
-    "134": 22,
-    "135": 11,
-    "434": 14,
-    "471": 9,
-    "675": 21,
-    "Obs": NaN
+    "134": 18,
+    "135": 12,
+    "434": 13,
+    "471": 1,
+    "675": 20,
+    "Obs": 5
   },
   {
     "ID_produto": "HCB61CSN",
@@ -174,12 +860,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 179.99,
     "Promoçao": NaN,
-    "134": 19,
-    "135": 22,
-    "434": 2,
-    "471": 10,
-    "675": 6,
-    "Obs": NaN
+    "134": 7,
+    "135": 21,
+    "434": 0,
+    "471": 1,
+    "675": 5,
+    "Obs": 4
   },
   {
     "ID_produto": "K46DA02SI",
@@ -188,12 +874,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 119.99,
     "Promoçao": NaN,
-    "134": 5,
-    "135": 16,
-    "434": 19,
-    "471": 12,
-    "675": 9,
-    "Obs": NaN
+    "134": 1,
+    "135": 11,
+    "434": 7,
+    "471": 6,
+    "675": 6,
+    "Obs": 5
   },
   {
     "ID_produto": "K6CY2PSI",
@@ -207,7 +893,7 @@ const produtosData = [
     "434": 8,
     "471": 16,
     "675": 7,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "K6DHN10SI",
@@ -216,12 +902,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 159.99,
     "Promoçao": 79.99,
-    "134": 21,
+    "134": 20,
     "135": 43,
     "434": 17,
     "471": 23,
     "675": 28,
-    "Obs": 159.99
+    "Obs": 5
   },
   {
     "ID_produto": "K6HC2PSI",
@@ -231,11 +917,11 @@ const produtosData = [
     "Preço_original": 199.99,
     "Promoçao": NaN,
     "134": 10,
-    "135": 11,
+    "135": 7,
     "434": 9,
     "471": 13,
     "675": 10,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KMD6N10SI",
@@ -247,9 +933,9 @@ const produtosData = [
     "134": 6,
     "135": 12,
     "434": 8,
-    "471": 6,
+    "471": 5,
     "675": 7,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KMDH11XSI",
@@ -258,12 +944,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 10,
+    "134": 8,
     "135": 24,
     "434": 8,
     "471": 7,
     "675": 10,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "LZ82NMCSI",
@@ -273,11 +959,11 @@ const produtosData = [
     "Preço_original": 139.99,
     "Promoçao": NaN,
     "134": 8,
-    "135": 5,
-    "434": 6,
-    "471": 12,
-    "675": 9,
-    "Obs": NaN
+    "135": 0,
+    "434": 5,
+    "471": 8,
+    "675": 7,
+    "Obs": 4
   },
   {
     "ID_produto": "LZJQNATSI",
@@ -287,11 +973,11 @@ const produtosData = [
     "Preço_original": 259.99,
     "Promoçao": NaN,
     "134": 5,
-    "135": 14,
+    "135": 10,
     "434": 14,
-    "471": 9,
+    "471": 8,
     "675": 12,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "0201A0LEN",
@@ -300,12 +986,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 69.99,
     "Promoçao": 54.99,
-    "134": 3,
+    "134": 0,
     "135": 6,
     "434": 0,
-    "471": 11,
-    "675": 12,
-    "Obs": 69.99
+    "471": 4,
+    "675": 9,
+    "Obs": 3
   },
   {
     "ID_produto": "022DN0A00S",
@@ -314,12 +1000,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 89.99,
     "Promoçao": NaN,
-    "134": 8,
+    "134": 5,
     "135": 0,
     "434": 34,
     "471": 7,
-    "675": 24,
-    "Obs": NaN
+    "675": 0,
+    "Obs": 3
   },
   {
     "ID_produto": "3M6JN10EN",
@@ -332,8 +1018,8 @@ const produtosData = [
     "135": 13,
     "434": 6,
     "471": 7,
-    "675": 8,
-    "Obs": NaN
+    "675": 7,
+    "Obs": 5
   },
   {
     "ID_produto": "4A92N10EN",
@@ -343,11 +1029,11 @@ const produtosData = [
     "Preço_original": 69.99,
     "Promoçao": NaN,
     "134": -1,
-    "135": 43,
-    "434": 15,
-    "471": 14,
-    "675": 7,
-    "Obs": NaN
+    "135": 33,
+    "434": 13,
+    "471": -5,
+    "675": 6,
+    "Obs": 3
   },
   {
     "ID_produto": "4AP8N10EN",
@@ -357,11 +1043,11 @@ const produtosData = [
     "Preço_original": 79.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 13,
+    "135": 8,
     "434": 13,
     "471": 14,
     "675": 13,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "4D8AM2H07S",
@@ -373,9 +1059,9 @@ const produtosData = [
     "134": 7,
     "135": 3,
     "434": 21,
-    "471": 8,
+    "471": 0,
     "675": 9,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "4FEFN0AEN",
@@ -385,11 +1071,11 @@ const produtosData = [
     "Preço_original": 69.99,
     "Promoçao": NaN,
     "134": 7,
-    "135": 109,
-    "434": 17,
+    "135": 62,
+    "434": 16,
     "471": -1,
-    "675": 52,
-    "Obs": NaN
+    "675": 49,
+    "Obs": 4
   },
   {
     "ID_produto": "4FGW6DEN",
@@ -399,11 +1085,11 @@ const produtosData = [
     "Preço_original": 99.99,
     "Promoçao": NaN,
     "134": 3,
-    "135": 15,
-    "434": 18,
-    "471": 7,
-    "675": 10,
-    "Obs": NaN
+    "135": 11,
+    "434": 17,
+    "471": 6,
+    "675": 9,
+    "Obs": 5
   },
   {
     "ID_produto": "4HC21DEN",
@@ -412,12 +1098,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 219.99,
     "Promoçao": NaN,
-    "134": 7,
-    "135": 5,
+    "134": 5,
+    "135": 4,
     "434": 4,
-    "471": 7,
+    "471": 6,
     "675": 8,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4KFBAX7EN",
@@ -426,12 +1112,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 139.99,
     "Promoçao": NaN,
-    "134": 11,
-    "135": 3,
-    "434": 10,
-    "471": 6,
-    "675": 10,
-    "Obs": NaN
+    "134": 10,
+    "135": 2,
+    "434": 9,
+    "471": 5,
+    "675": 7,
+    "Obs": 5
   },
   {
     "ID_produto": "H9CJ1BSN",
@@ -440,12 +1126,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 8,
-    "135": 8,
+    "134": 7,
+    "135": 7,
     "434": 1,
-    "471": 13,
+    "471": 12,
     "675": 5,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "K58J7LSI",
@@ -454,12 +1140,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 159.99,
     "Promoçao": NaN,
-    "134": 8,
-    "135": 20,
+    "134": 7,
+    "135": 19,
     "434": 3,
     "471": 7,
     "675": 7,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "K5TDN10SI",
@@ -468,12 +1154,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 159.99,
     "Promoçao": NaN,
-    "134": 17,
+    "134": 16,
     "135": 3,
     "434": 5,
-    "471": 12,
-    "675": 8,
-    "Obs": NaN
+    "471": 10,
+    "675": 7,
+    "Obs": 5
   },
   {
     "ID_produto": "K6CYRWVSI",
@@ -482,12 +1168,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 219.99,
     "Promoçao": NaN,
-    "134": 10,
+    "134": 9,
     "135": 7,
     "434": 2,
     "471": 11,
-    "675": 6,
-    "Obs": NaN
+    "675": 5,
+    "Obs": 5
   },
   {
     "ID_produto": "K6ELN10SI",
@@ -497,25 +1183,25 @@ const produtosData = [
     "Preço_original": 159.99,
     "Promoçao": NaN,
     "134": 4,
-    "135": 9,
+    "135": 8,
     "434": 13,
     "471": 19,
-    "675": 12,
-    "Obs": NaN
+    "675": 11,
+    "Obs": 5
   },
   {
     "ID_produto": "KCDM1CSN",
     "Produto": "Meias",
-    "Descrição": "Meias Malha ",
+    "Descrição": "Meias Malha Unissex",
     "Genero": "Unissex",
     "Preço_original": 29.99,
     "Promoçao": NaN,
-    "134": 9,
+    "134": 8,
     "135": 1,
-    "434": 13,
-    "471": 13,
+    "434": 11,
+    "471": 11,
     "675": 14,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KTMZHLHSI",
@@ -529,7 +1215,7 @@ const produtosData = [
     "434": 6,
     "471": 5,
     "675": 14,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "LZ32HMJSI",
@@ -538,12 +1224,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 159.99,
     "Promoçao": NaN,
-    "134": 9,
+    "134": 6,
     "135": 2,
     "434": 5,
     "471": 7,
-    "675": 17,
-    "Obs": NaN
+    "675": 15,
+    "Obs": 5
   },
   {
     "ID_produto": "LZ82HNBSI",
@@ -552,12 +1238,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 139.99,
     "Promoçao": NaN,
-    "134": 7,
+    "134": 5,
     "135": 0,
-    "434": 10,
-    "471": 10,
-    "675": 11,
-    "Obs": NaN
+    "434": 8,
+    "471": 9,
+    "675": 10,
+    "Obs": 4
   },
   {
     "ID_produto": "LZ8ZHLESI",
@@ -566,12 +1252,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 239.99,
     "Promoçao": NaN,
-    "134": 1,
-    "135": 5,
-    "434": 8,
-    "471": 8,
+    "134": 0,
+    "135": 4,
+    "434": 7,
+    "471": 7,
     "675": 8,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "LZD01ASI",
@@ -585,7 +1271,7 @@ const produtosData = [
     "434": 10,
     "471": 7,
     "675": 15,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "0BG11CEN",
@@ -594,12 +1280,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 269.99,
     "Promoçao": NaN,
-    "134": 19,
+    "134": 18,
     "135": 17,
     "434": 18,
-    "471": 15,
-    "675": 15,
-    "Obs": NaN
+    "471": 10,
+    "675": 13,
+    "Obs": 5
   },
   {
     "ID_produto": "4AUWN10EN",
@@ -612,8 +1298,8 @@ const produtosData = [
     "135": 21,
     "434": 17,
     "471": 16,
-    "675": 14,
-    "Obs": NaN
+    "675": 12,
+    "Obs": 5
   },
   {
     "ID_produto": "4H5H1TEN",
@@ -622,12 +1308,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 149.99,
     "Promoçao": NaN,
-    "134": 10,
+    "134": 7,
     "135": 0,
-    "434": 4,
-    "471": 3,
+    "434": 2,
+    "471": 2,
     "675": 0,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "4HA41BEN",
@@ -640,8 +1326,8 @@ const produtosData = [
     "135": 4,
     "434": 0,
     "471": 10,
-    "675": 8,
-    "Obs": NaN
+    "675": 7,
+    "Obs": 4
   },
   {
     "ID_produto": "4HB5KSAEN",
@@ -650,12 +1336,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 99.99,
     "Promoçao": NaN,
-    "134": 11,
+    "134": 9,
     "135": 8,
-    "434": 11,
+    "434": 10,
     "471": 10,
     "675": 9,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "K5AGW05SI",
@@ -664,12 +1350,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 129.99,
     "Promoçao": NaN,
-    "134": 12,
-    "135": 9,
-    "434": 11,
-    "471": 10,
-    "675": 8,
-    "Obs": 129.99
+    "134": 1,
+    "135": 4,
+    "434": 8,
+    "471": 18,
+    "675": 1,
+    "Obs": 5
   },
   {
     "ID_produto": "K5CX11CSI",
@@ -679,11 +1365,11 @@ const produtosData = [
     "Preço_original": 319.99,
     "Promoçao": NaN,
     "134": 15,
-    "135": 16,
+    "135": 13,
     "434": 12,
-    "471": 12,
+    "471": 11,
     "675": 13,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KG3M2BSI",
@@ -692,12 +1378,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 249.99,
     "Promoçao": NaN,
-    "134": 13,
-    "135": 16,
-    "434": 6,
+    "134": 12,
+    "135": 11,
+    "434": 5,
     "471": 7,
-    "675": 7,
-    "Obs": NaN
+    "675": 4,
+    "Obs": 5
   },
   {
     "ID_produto": "KGML1HSI",
@@ -706,12 +1392,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 139.99,
     "Promoçao": NaN,
-    "134": 16,
-    "135": 14,
+    "134": 15,
+    "135": 13,
     "434": 14,
-    "471": 16,
+    "471": 15,
     "675": 12,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "LZDJRYPSI",
@@ -721,11 +1407,11 @@ const produtosData = [
     "Preço_original": 139.99,
     "Promoçao": NaN,
     "134": 13,
-    "135": 9,
-    "434": 11,
-    "471": 5,
+    "135": 5,
+    "434": 9,
+    "471": 4,
     "675": 10,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "LZDL1JSI",
@@ -736,10 +1422,10 @@ const produtosData = [
     "Promoçao": NaN,
     "134": 13,
     "135": 6,
-    "434": 12,
+    "434": 11,
     "471": 12,
     "675": 12,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "LZF7AXTSI",
@@ -753,7 +1439,7 @@ const produtosData = [
     "434": 10,
     "471": 12,
     "675": 12,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4ADD6REN",
@@ -762,12 +1448,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 69.99,
     "Promoçao": NaN,
-    "134": 12,
+    "134": 11,
     "135": 0,
     "434": 15,
     "471": 10,
     "675": 15,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "4AJE1AEN",
@@ -777,11 +1463,11 @@ const produtosData = [
     "Preço_original": 89.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 12,
+    "135": 13,
     "434": 15,
-    "471": 7,
+    "471": 17,
     "675": 14,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "4AJEM2HEN",
@@ -791,11 +1477,11 @@ const produtosData = [
     "Preço_original": 89.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 11,
-    "434": 14,
-    "471": 14,
+    "135": 8,
+    "434": 13,
+    "471": 0,
     "675": 14,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "4AJEN10EN",
@@ -804,12 +1490,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 89.99,
     "Promoçao": NaN,
-    "134": 9,
-    "135": 8,
+    "134": 7,
+    "135": 5,
     "434": 15,
-    "471": 9,
-    "675": 15,
-    "Obs": NaN
+    "471": -1,
+    "675": 10,
+    "Obs": 4
   },
   {
     "ID_produto": "4ATAA2FEN",
@@ -819,11 +1505,11 @@ const produtosData = [
     "Preço_original": 79.99,
     "Promoçao": NaN,
     "134": 9,
-    "135": 13,
+    "135": 11,
     "434": 15,
     "471": 13,
     "675": 14,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4AUDAX7EN",
@@ -833,11 +1519,11 @@ const produtosData = [
     "Preço_original": 89.99,
     "Promoçao": NaN,
     "134": 4,
-    "135": 19,
+    "135": 16,
     "434": 13,
     "471": 10,
     "675": 7,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4HB51GEN",
@@ -847,11 +1533,11 @@ const produtosData = [
     "Preço_original": 99.99,
     "Promoçao": NaN,
     "134": 9,
-    "135": 10,
+    "135": 7,
     "434": 12,
     "471": 11,
     "675": 10,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4K53N10EN",
@@ -865,7 +1551,7 @@ const produtosData = [
     "434": 11,
     "471": 0,
     "675": 2,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "7D1R1AEN",
@@ -874,12 +1560,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 179.99,
     "Promoçao": NaN,
-    "134": 9,
-    "135": 7,
-    "434": 9,
-    "471": 7,
-    "675": 6,
-    "Obs": 159.99
+    "134": 7,
+    "135": 5,
+    "434": 8,
+    "471": 5,
+    "675": 1,
+    "Obs": 5
   },
   {
     "ID_produto": "K4FL11DSI",
@@ -888,12 +1574,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 159.99,
     "Promoçao": NaN,
-    "134": 9,
-    "135": 7,
-    "434": 13,
-    "471": 8,
+    "134": 8,
+    "135": 3,
+    "434": 12,
+    "471": 0,
     "675": 10,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "K6NY13WSI",
@@ -903,11 +1589,11 @@ const produtosData = [
     "Preço_original": 179.99,
     "Promoçao": NaN,
     "134": 4,
-    "135": 4,
+    "135": 2,
     "434": 8,
     "471": 9,
-    "675": 5,
-    "Obs": 179.99
+    "675": 4,
+    "Obs": 5
   },
   {
     "ID_produto": "K6RP8KSI",
@@ -921,7 +1607,7 @@ const produtosData = [
     "434": 14,
     "471": 12,
     "675": 12,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KGKM1KSI",
@@ -930,12 +1616,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 269.99,
     "Promoçao": NaN,
-    "134": 2,
+    "134": 1,
     "135": 4,
-    "434": 9,
+    "434": 8,
     "471": 4,
     "675": 10,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KHYN1ASN",
@@ -944,12 +1630,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 239.99,
     "Promoçao": NaN,
-    "134": 1,
-    "135": 19,
+    "134": 0,
+    "135": 13,
     "434": 11,
-    "471": 4,
+    "471": 0,
     "675": -2,
-    "Obs": NaN
+    "Obs": 2
   },
   {
     "ID_produto": "LZDJ1CSI",
@@ -959,11 +1645,11 @@ const produtosData = [
     "Preço_original": 139.99,
     "Promoçao": NaN,
     "134": 10,
-    "135": 7,
-    "434": 12,
+    "135": 4,
+    "434": 9,
     "471": 12,
-    "675": 12,
-    "Obs": NaN
+    "675": 6,
+    "Obs": 5
   },
   {
     "ID_produto": "LZDL1HSI",
@@ -977,7 +1663,7 @@ const produtosData = [
     "434": 13,
     "471": 13,
     "675": 10,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "LZKZ1BSI",
@@ -987,11 +1673,11 @@ const produtosData = [
     "Preço_original": 149.99,
     "Promoçao": NaN,
     "134": 12,
-    "135": 12,
-    "434": 12,
+    "135": 10,
+    "434": 9,
     "471": 11,
     "675": 13,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "0BFXN10EN",
@@ -1001,11 +1687,11 @@ const produtosData = [
     "Preço_original": 219.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 23,
+    "135": 18,
     "434": 2,
     "471": 0,
     "675": 0,
-    "Obs": 219.99
+    "Obs": 2
   },
   {
     "ID_produto": "53HKNMCEN",
@@ -1018,8 +1704,8 @@ const produtosData = [
     "135": 12,
     "434": 0,
     "471": 0,
-    "675": 12,
-    "Obs": 119.99
+    "675": 11,
+    "Obs": 2
   },
   {
     "ID_produto": "HD3J1ASN",
@@ -1033,7 +1719,7 @@ const produtosData = [
     "434": 0,
     "471": 0,
     "675": 0,
-    "Obs": NaN
+    "Obs": 1
   },
   {
     "ID_produto": "HD3JNMCSN",
@@ -1047,7 +1733,7 @@ const produtosData = [
     "434": 5,
     "471": 6,
     "675": 6,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "K6TA13ESI",
@@ -1061,7 +1747,7 @@ const produtosData = [
     "434": 0,
     "471": 0,
     "675": 0,
-    "Obs": NaN
+    "Obs": 1
   },
   {
     "ID_produto": "K6UE12WSI",
@@ -1070,12 +1756,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 329.99,
     "Promoçao": NaN,
-    "134": 3,
+    "134": 2,
     "135": 12,
     "434": 0,
     "471": 0,
     "675": 0,
-    "Obs": NaN
+    "Obs": 2
   },
   {
     "ID_produto": "K6VZHJVSI",
@@ -1086,10 +1772,10 @@ const produtosData = [
     "Promoçao": NaN,
     "134": 5,
     "135": 11,
-    "434": 5,
-    "471": 4,
-    "675": 5,
-    "Obs": NaN
+    "434": 2,
+    "471": 5,
+    "675": 2,
+    "Obs": 5
   },
   {
     "ID_produto": "K79A12ZSI",
@@ -1098,12 +1784,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 3,
-    "135": 8,
+    "134": 0,
+    "135": 2,
     "434": 3,
-    "471": 4,
-    "675": 5,
-    "Obs": NaN
+    "471": 3,
+    "675": 4,
+    "Obs": 4
   },
   {
     "ID_produto": "KGKM2HSI",
@@ -1113,11 +1799,11 @@ const produtosData = [
     "Preço_original": 269.99,
     "Promoçao": NaN,
     "134": 7,
-    "135": 12,
+    "135": 11,
     "434": 7,
     "471": 7,
     "675": 7,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "LZJJ1ASI",
@@ -1127,11 +1813,11 @@ const produtosData = [
     "Preço_original": 259.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 10,
+    "135": 7,
     "434": 0,
     "471": 0,
     "675": 0,
-    "Obs": NaN
+    "Obs": 1
   },
   {
     "ID_produto": "LZJJ1BSI",
@@ -1141,11 +1827,11 @@ const produtosData = [
     "Preço_original": 259.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 12,
+    "135": 11,
     "434": 0,
     "471": 0,
     "675": 0,
-    "Obs": NaN
+    "Obs": 1
   },
   {
     "ID_produto": "LZKN1BSI",
@@ -1155,11 +1841,11 @@ const produtosData = [
     "Preço_original": 239.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 8,
+    "135": 5,
     "434": 0,
     "471": 0,
     "675": 0,
-    "Obs": NaN
+    "Obs": 1
   },
   {
     "ID_produto": "0299A53EN",
@@ -1168,12 +1854,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 59.99,
     "Promoçao": 39.99,
-    "134": 2,
-    "135": 10,
-    "434": 7,
-    "471": 7,
-    "675": 17,
-    "Obs": 59.99
+    "134": 0,
+    "135": 7,
+    "434": 6,
+    "471": 5,
+    "675": 15,
+    "Obs": 4
   },
   {
     "ID_produto": "3MBDNMCEN",
@@ -1182,12 +1868,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 119.99,
     "Promoçao": NaN,
-    "134": 5,
-    "135": 18,
-    "434": 6,
-    "471": 11,
-    "675": 13,
-    "Obs": NaN
+    "134": 3,
+    "135": 8,
+    "434": 5,
+    "471": 9,
+    "675": 9,
+    "Obs": 5
   },
   {
     "ID_produto": "4F8731MEN",
@@ -1197,11 +1883,11 @@ const produtosData = [
     "Preço_original": 79.99,
     "Promoçao": NaN,
     "134": 4,
-    "135": 10,
-    "434": 6,
+    "135": 11,
+    "434": 4,
     "471": 6,
     "675": 15,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4FFZN0AEN",
@@ -1212,10 +1898,10 @@ const produtosData = [
     "Promoçao": NaN,
     "134": 0,
     "135": 5,
-    "434": 6,
+    "434": 4,
     "471": 0,
     "675": 11,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "4HB5N10EN",
@@ -1224,12 +1910,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 99.99,
     "Promoçao": NaN,
-    "134": 8,
-    "135": 11,
-    "434": 7,
-    "471": 8,
+    "134": 6,
+    "135": 1,
+    "434": 5,
+    "471": 7,
     "675": 12,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "51TGWB8EN",
@@ -1239,11 +1925,11 @@ const produtosData = [
     "Preço_original": 69.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 10,
+    "135": 6,
     "434": 0,
     "471": 0,
     "675": 11,
-    "Obs": NaN
+    "Obs": 2
   },
   {
     "ID_produto": "5EATXM2EN",
@@ -1253,11 +1939,11 @@ const produtosData = [
     "Preço_original": 79.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 5,
+    "135": 3,
     "434": 0,
     "471": 0,
     "675": 13,
-    "Obs": NaN
+    "Obs": 2
   },
   {
     "ID_produto": "5G9NNANEN",
@@ -1271,7 +1957,7 @@ const produtosData = [
     "434": 0,
     "471": 0,
     "675": 10,
-    "Obs": NaN
+    "Obs": 2
   },
   {
     "ID_produto": "KG2X1FSI",
@@ -1281,11 +1967,11 @@ const produtosData = [
     "Preço_original": 199.99,
     "Promoçao": NaN,
     "134": 13,
-    "135": 19,
+    "135": -1,
     "434": 11,
-    "471": 11,
+    "471": 8,
     "675": 15,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "LZ99EAISI",
@@ -1299,7 +1985,7 @@ const produtosData = [
     "434": 13,
     "471": 11,
     "675": 9,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4AUCR0BEN",
@@ -1309,11 +1995,11 @@ const produtosData = [
     "Preço_original": 99.99,
     "Promoçao": NaN,
     "134": 1,
-    "135": 37,
-    "434": 11,
-    "471": 11,
+    "135": 30,
+    "434": 10,
+    "471": 9,
     "675": 7,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "H9VH1ASN",
@@ -1324,10 +2010,10 @@ const produtosData = [
     "Promoçao": NaN,
     "134": 1,
     "135": 19,
-    "434": 7,
-    "471": 20,
+    "434": 5,
+    "471": 16,
     "675": 12,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "LZ7BHMJSI",
@@ -1336,12 +2022,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 219.99,
     "Promoçao": NaN,
-    "134": 8,
-    "135": 2,
-    "434": 12,
-    "471": 18,
-    "675": 12,
-    "Obs": NaN
+    "134": 3,
+    "135": 1,
+    "434": 8,
+    "471": 16,
+    "675": 11,
+    "Obs": 5
   },
   {
     "ID_produto": "N3A7AX7EN",
@@ -1350,12 +2036,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 99.99,
     "Promoçao": NaN,
-    "134": 26,
-    "135": 28,
-    "434": 14,
-    "471": 1,
-    "675": 12,
-    "Obs": NaN
+    "134": 59,
+    "135": 27,
+    "434": 13,
+    "471": 2,
+    "675": 13,
+    "Obs": 5
   },
   {
     "ID_produto": "K5WU4XSI",
@@ -1365,11 +2051,11 @@ const produtosData = [
     "Preço_original": 179.99,
     "Promoçao": NaN,
     "134": 18,
-    "135": 19,
+    "135": 17,
     "434": 16,
-    "471": 25,
+    "471": 0,
     "675": 16,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "HBXC1GSN",
@@ -1378,12 +2064,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 15,
-    "135": 25,
-    "434": 14,
-    "471": 14,
-    "675": 9,
-    "Obs": NaN
+    "134": 1,
+    "135": 19,
+    "434": 1,
+    "471": 2,
+    "675": 7,
+    "Obs": 5
   },
   {
     "ID_produto": "H9UN1ASN",
@@ -1392,12 +2078,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 269.99,
     "Promoçao": NaN,
-    "134": 5,
+    "134": 2,
     "135": 9,
     "434": 7,
-    "471": 12,
+    "471": -1,
     "675": 12,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "0B5DN10EN",
@@ -1407,11 +2093,11 @@ const produtosData = [
     "Preço_original": 169.99,
     "Promoçao": NaN,
     "134": 12,
-    "135": 12,
+    "135": 6,
     "434": 16,
     "471": 10,
-    "675": 11,
-    "Obs": NaN
+    "675": 12,
+    "Obs": 5
   },
   {
     "ID_produto": "K5UR1ZSI",
@@ -1421,11 +2107,11 @@ const produtosData = [
     "Preço_original": 219.99,
     "Promoçao": NaN,
     "134": 20,
-    "135": 29,
+    "135": 26,
     "434": 17,
     "471": 17,
     "675": 24,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4F8727JEN",
@@ -1434,12 +2120,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 79.99,
     "Promoçao": NaN,
-    "134": 23,
-    "135": 28,
-    "434": 27,
-    "471": 14,
+    "134": 19,
+    "135": 24,
+    "434": 26,
+    "471": 13,
     "675": 24,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4HBDNMCEN",
@@ -1448,12 +2134,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 79.99,
     "Promoçao": NaN,
-    "134": 5,
-    "135": 6,
-    "434": 9,
-    "471": 14,
-    "675": 10,
-    "Obs": NaN
+    "134": 4,
+    "135": 3,
+    "434": 8,
+    "471": 13,
+    "675": 9,
+    "Obs": 5
   },
   {
     "ID_produto": "4AP7RX8EN",
@@ -1462,12 +2148,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 89.99,
     "Promoçao": NaN,
-    "134": 20,
-    "135": 1,
-    "434": 16,
-    "471": 17,
+    "134": 17,
+    "135": -1,
+    "434": 15,
+    "471": 16,
     "675": 13,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "N1TEM2H07S",
@@ -1476,12 +2162,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 69.99,
     "Promoçao": NaN,
-    "134": 17,
-    "135": 13,
-    "434": 32,
-    "471": 17,
-    "675": 21,
-    "Obs": NaN
+    "134": 40,
+    "135": 33,
+    "434": 29,
+    "471": 22,
+    "675": 17,
+    "Obs": 5
   },
   {
     "ID_produto": "K6TNNMCSI",
@@ -1490,12 +2176,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 219.99,
     "Promoçao": NaN,
-    "134": 18,
+    "134": 16,
     "135": 2,
     "434": 16,
-    "471": 14,
+    "471": 12,
     "675": 17,
-    "Obs": 219.99
+    "Obs": 5
   },
   {
     "ID_produto": "HFH6YX8SN",
@@ -1504,12 +2190,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 179.99,
     "Promoçao": 89.99,
-    "134": 29,
-    "135": 3,
-    "434": 20,
-    "471": 19,
+    "134": 27,
+    "135": 2,
+    "434": 19,
+    "471": 18,
     "675": 5,
-    "Obs": 179.99
+    "Obs": 5
   },
   {
     "ID_produto": "HFH6N10EN",
@@ -1518,12 +2204,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 179.99,
     "Promoçao": 89.99,
-    "134": 29,
-    "135": 74,
+    "134": 25,
+    "135": 59,
     "434": 10,
-    "471": 14,
-    "675": 13,
-    "Obs": 179.99
+    "471": 13,
+    "675": 12,
+    "Obs": 5
   },
   {
     "ID_produto": "K6CL7VSI",
@@ -1533,11 +2219,11 @@ const produtosData = [
     "Preço_original": 159.99,
     "Promoçao": NaN,
     "134": 12,
-    "135": 11,
-    "434": 13,
+    "135": 10,
+    "434": 12,
     "471": 12,
-    "675": 4,
-    "Obs": NaN
+    "675": 3,
+    "Obs": 5
   },
   {
     "ID_produto": "K6RPN10SI",
@@ -1547,11 +2233,11 @@ const produtosData = [
     "Preço_original": 179.99,
     "Promoçao": NaN,
     "134": 14,
-    "135": 12,
+    "135": 11,
     "434": 15,
     "471": 17,
     "675": 17,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "K5WL6ESI",
@@ -1560,12 +2246,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 239.99,
     "Promoçao": NaN,
-    "134": 1,
+    "134": 0,
     "135": 5,
-    "434": 11,
+    "434": 10,
     "471": 12,
-    "675": 7,
-    "Obs": NaN
+    "675": 4,
+    "Obs": 4
   },
   {
     "ID_produto": "K0VUAX7SI",
@@ -1574,12 +2260,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 49,
-    "135": 37,
-    "434": 33,
-    "471": 45,
-    "675": 15,
-    "Obs": NaN
+    "134": 57,
+    "135": 63,
+    "434": 35,
+    "471": 34,
+    "675": 18,
+    "Obs": 5
   },
   {
     "ID_produto": "KFU81DSN",
@@ -1589,11 +2275,11 @@ const produtosData = [
     "Preço_original": 89.99,
     "Promoçao": NaN,
     "134": 23,
-    "135": 70,
+    "135": 68,
     "434": 22,
-    "471": 23,
-    "675": 19,
-    "Obs": NaN
+    "471": 21,
+    "675": 17,
+    "Obs": 5
   },
   {
     "ID_produto": "KFU81FSN",
@@ -1607,7 +2293,7 @@ const produtosData = [
     "434": 11,
     "471": 11,
     "675": 12,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KFTGN10SI",
@@ -1620,8 +2306,8 @@ const produtosData = [
     "135": 41,
     "434": 14,
     "471": 11,
-    "675": 19,
-    "Obs": NaN
+    "675": 18,
+    "Obs": 5
   },
   {
     "ID_produto": "77UF1CEN",
@@ -1632,10 +2318,10 @@ const produtosData = [
     "Promoçao": NaN,
     "134": 6,
     "135": 9,
-    "434": 6,
-    "471": 5,
+    "434": 5,
+    "471": 4,
     "675": 14,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "SC9VN10SI",
@@ -1649,7 +2335,7 @@ const produtosData = [
     "434": 0,
     "471": 0,
     "675": 0,
-    "Obs": NaN
+    "Obs": 1
   },
   {
     "ID_produto": "KCGA1ASN",
@@ -1658,12 +2344,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 99.99,
     "Promoçao": NaN,
-    "134": 7,
+    "134": 6,
     "135": 47,
     "434": 8,
     "471": 10,
     "675": 7,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KH0V1BSN",
@@ -1677,7 +2363,7 @@ const produtosData = [
     "434": 6,
     "471": 7,
     "675": 6,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4H1NN10EN",
@@ -1686,12 +2372,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 99.99,
     "Promoçao": 59.99,
-    "134": 5,
-    "135": 11,
-    "434": 3,
+    "134": 1,
+    "135": 7,
+    "434": 2,
     "471": 11,
     "675": 7,
-    "Obs": 99.99
+    "Obs": 5
   },
   {
     "ID_produto": "LZCF1BSI",
@@ -1700,12 +2386,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 13,
+    "134": 11,
     "135": 17,
     "434": 10,
     "471": 1,
     "675": 8,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KTVG4ASI",
@@ -1714,12 +2400,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 159.99,
     "Promoçao": NaN,
-    "134": 45,
-    "135": 8,
+    "134": 37,
+    "135": 5,
     "434": 1,
-    "471": 7,
-    "675": 17,
-    "Obs": NaN
+    "471": 1,
+    "675": 15,
+    "Obs": 5
   },
   {
     "ID_produto": "KTNUAX7SI",
@@ -1728,12 +2414,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 149.99,
     "Promoçao": NaN,
-    "134": 47,
-    "135": 157,
-    "434": 72,
-    "471": 94,
-    "675": 151,
-    "Obs": NaN
+    "134": 41,
+    "135": 122,
+    "434": 59,
+    "471": 20,
+    "675": 149,
+    "Obs": 5
   },
   {
     "ID_produto": "LZJ6NMCSI",
@@ -1743,11 +2429,11 @@ const produtosData = [
     "Preço_original": 269.99,
     "Promoçao": NaN,
     "134": 15,
-    "135": 35,
+    "135": 26,
     "434": 9,
-    "471": 11,
+    "471": 10,
     "675": 10,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "K48R2BSI",
@@ -1756,12 +2442,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 219.99,
     "Promoçao": NaN,
-    "134": 18,
-    "135": 27,
-    "434": 20,
-    "471": 15,
-    "675": 24,
-    "Obs": NaN
+    "134": 16,
+    "135": 26,
+    "434": 19,
+    "471": 29,
+    "675": 22,
+    "Obs": 5
   },
   {
     "ID_produto": "K48FAX7SI",
@@ -1771,11 +2457,11 @@ const produtosData = [
     "Preço_original": 239.99,
     "Promoçao": NaN,
     "134": 22,
-    "135": 28,
-    "434": 15,
-    "471": 10,
-    "675": 9,
-    "Obs": NaN
+    "135": 21,
+    "434": 11,
+    "471": 25,
+    "675": 7,
+    "Obs": 5
   },
   {
     "ID_produto": "0227NATEN",
@@ -1784,12 +2470,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 89.99,
     "Promoçao": NaN,
-    "134": 37,
-    "135": 98,
-    "434": 43,
-    "471": 49,
-    "675": 6,
-    "Obs": NaN
+    "134": 24,
+    "135": 48,
+    "434": 31,
+    "471": 75,
+    "675": 2,
+    "Obs": 5
   },
   {
     "ID_produto": "H1UC2ASN",
@@ -1798,12 +2484,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 259.99,
     "Promoçao": NaN,
-    "134": 15,
-    "135": 15,
-    "434": 4,
+    "134": 10,
+    "135": 18,
+    "434": 2,
     "471": 13,
     "675": 17,
-    "Obs": 259.99
+    "Obs": 5
   },
   {
     "ID_produto": "H1MV2DSN",
@@ -1812,12 +2498,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 219.99,
     "Promoçao": NaN,
-    "134": 18,
-    "135": 15,
-    "434": 10,
-    "471": 15,
-    "675": 18,
-    "Obs": NaN
+    "134": 36,
+    "135": 62,
+    "434": 22,
+    "471": 28,
+    "675": 5,
+    "Obs": 5
   },
   {
     "ID_produto": "H1WN1ASN",
@@ -1826,12 +2512,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 219.99,
     "Promoçao": NaN,
-    "134": 31,
-    "135": 15,
-    "434": 15,
-    "471": 15,
-    "675": 31,
-    "Obs": NaN
+    "134": 30,
+    "135": 17,
+    "434": 12,
+    "471": 12,
+    "675": 14,
+    "Obs": 5
   },
   {
     "ID_produto": "H1VV1ASN",
@@ -1840,12 +2526,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 18,
-    "135": 49,
-    "434": 12,
-    "471": 15,
+    "134": 17,
+    "135": 47,
+    "434": 11,
+    "471": 13,
     "675": 49,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "HD3F1DSN",
@@ -1854,12 +2540,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 8,
-    "135": 26,
-    "434": 8,
+    "134": 7,
+    "135": 24,
+    "434": 7,
     "471": 8,
     "675": 9,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KTNYNATSI",
@@ -1868,12 +2554,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 36,
-    "135": 43,
-    "434": 18,
-    "471": 28,
-    "675": 19,
-    "Obs": NaN
+    "134": 34,
+    "135": 34,
+    "434": 15,
+    "471": 24,
+    "675": 9,
+    "Obs": 5
   },
   {
     "ID_produto": "LZ17HGTSI",
@@ -1882,12 +2568,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 239.99,
     "Promoçao": NaN,
-    "134": 27,
-    "135": 12,
+    "134": 23,
+    "135": 11,
     "434": 13,
-    "471": 12,
-    "675": 18,
-    "Obs": NaN
+    "471": 24,
+    "675": 17,
+    "Obs": 5
   },
   {
     "ID_produto": "4AL6M2HEN",
@@ -1896,12 +2582,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 89.99,
     "Promoçao": NaN,
-    "134": 70,
-    "135": 119,
-    "434": 93,
-    "471": 78,
-    "675": 116,
-    "Obs": NaN
+    "134": 61,
+    "135": 103,
+    "434": 84,
+    "471": -5,
+    "675": 112,
+    "Obs": 4
   },
   {
     "ID_produto": "KYQPAXTSN",
@@ -1910,12 +2596,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 69.99,
     "Promoçao": NaN,
-    "134": 6,
-    "135": 26,
-    "434": 10,
-    "471": 12,
-    "675": 18,
-    "Obs": NaN
+    "134": 10,
+    "135": 22,
+    "434": 14,
+    "471": 16,
+    "675": 17,
+    "Obs": 5
   },
   {
     "ID_produto": "K4ANN0ASI",
@@ -1925,11 +2611,11 @@ const produtosData = [
     "Preço_original": 199.99,
     "Promoçao": NaN,
     "134": 18,
-    "135": 13,
-    "434": 2,
-    "471": 11,
-    "675": 17,
-    "Obs": NaN
+    "135": 11,
+    "434": 10,
+    "471": 22,
+    "675": 20,
+    "Obs": 5
   },
   {
     "ID_produto": "LZ481ASI",
@@ -1938,12 +2624,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 269.99,
     "Promoçao": NaN,
-    "134": 19,
-    "135": 19,
+    "134": 17,
+    "135": 18,
     "434": 16,
-    "471": 11,
-    "675": 12,
-    "Obs": NaN
+    "471": 0,
+    "675": 10,
+    "Obs": 4
   },
   {
     "ID_produto": "3M11AX7EN",
@@ -1952,12 +2638,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 99.99,
     "Promoçao": NaN,
-    "134": 19,
-    "135": 55,
+    "134": 9,
+    "135": 47,
     "434": 26,
-    "471": 3,
-    "675": 19,
-    "Obs": NaN
+    "471": -1,
+    "675": 15,
+    "Obs": 4
   },
   {
     "ID_produto": "LZ7YN10SI",
@@ -1967,11 +2653,11 @@ const produtosData = [
     "Preço_original": 269.99,
     "Promoçao": NaN,
     "134": 12,
-    "135": 22,
-    "434": 10,
-    "471": 15,
+    "135": 21,
+    "434": 9,
+    "471": 14,
     "675": 17,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "N3A7HMJEN",
@@ -1980,12 +2666,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 99.99,
     "Promoçao": NaN,
-    "134": 37,
-    "135": 24,
-    "434": -3,
-    "471": 6,
-    "675": 29,
-    "Obs": NaN
+    "134": 77,
+    "135": 20,
+    "434": -5,
+    "471": 5,
+    "675": 8,
+    "Obs": 4
   },
   {
     "ID_produto": "KB9F1ASN",
@@ -1994,12 +2680,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 119.99,
     "Promoçao": NaN,
-    "134": 8,
-    "135": 18,
-    "434": 8,
+    "134": 5,
+    "135": 13,
+    "434": 6,
     "471": 0,
-    "675": 13,
-    "Obs": NaN
+    "675": 12,
+    "Obs": 4
   },
   {
     "ID_produto": "KB9F1BSN",
@@ -2009,11 +2695,11 @@ const produtosData = [
     "Preço_original": 119.99,
     "Promoçao": NaN,
     "134": 5,
-    "135": 1,
+    "135": 0,
     "434": 9,
     "471": 1,
     "675": 12,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "KGA71BSN",
@@ -2022,12 +2708,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 89.99,
     "Promoçao": NaN,
-    "134": 11,
+    "134": 9,
     "135": 17,
     "434": 8,
-    "471": 9,
-    "675": 13,
-    "Obs": NaN
+    "471": 7,
+    "675": 4,
+    "Obs": 5
   },
   {
     "ID_produto": "77LT1AEN",
@@ -2036,12 +2722,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 89.99,
     "Promoçao": NaN,
-    "134": 8,
-    "135": 10,
-    "434": 5,
-    "471": 8,
-    "675": 17,
-    "Obs": NaN
+    "134": 2,
+    "135": 9,
+    "434": 6,
+    "471": 6,
+    "675": 5,
+    "Obs": 5
   },
   {
     "ID_produto": "7CYGN10EN",
@@ -2051,11 +2737,11 @@ const produtosData = [
     "Preço_original": 179.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 5,
+    "135": 3,
     "434": 12,
-    "471": 10,
-    "675": 9,
-    "Obs": NaN
+    "471": 9,
+    "675": 8,
+    "Obs": 4
   },
   {
     "ID_produto": "KMD21ASI",
@@ -2064,12 +2750,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 139.99,
     "Promoçao": NaN,
-    "134": 17,
+    "134": 16,
     "135": 36,
     "434": 10,
-    "471": 2,
-    "675": 14,
-    "Obs": NaN
+    "471": 1,
+    "675": 13,
+    "Obs": 5
   },
   {
     "ID_produto": "KGYW2ASI",
@@ -2078,12 +2764,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 99.99,
     "Promoçao": NaN,
-    "134": 10,
+    "134": 6,
     "135": 32,
     "434": 14,
     "471": 17,
-    "675": 11,
-    "Obs": NaN
+    "675": 10,
+    "Obs": 5
   },
   {
     "ID_produto": "HB91N10SN",
@@ -2092,12 +2778,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 12,
-    "135": 20,
+    "134": 2,
+    "135": 19,
     "434": 3,
-    "471": 6,
-    "675": 5,
-    "Obs": NaN
+    "471": 0,
+    "675": 3,
+    "Obs": 4
   },
   {
     "ID_produto": "4H1VN0AEN",
@@ -2106,12 +2792,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 89.99,
     "Promoçao": NaN,
-    "134": 20,
-    "135": 19,
-    "434": 9,
-    "471": 48,
-    "675": 9,
-    "Obs": NaN
+    "134": 14,
+    "135": 20,
+    "434": 13,
+    "471": 41,
+    "675": 10,
+    "Obs": 5
   },
   {
     "ID_produto": "K5CX1ZSI",
@@ -2120,12 +2806,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 319.99,
     "Promoçao": NaN,
-    "134": 17,
+    "134": 28,
     "135": 16,
     "434": 7,
-    "471": 10,
-    "675": 7,
-    "Obs": NaN
+    "471": 9,
+    "675": 17,
+    "Obs": 5
   },
   {
     "ID_produto": "HAQ3N10EN",
@@ -2134,12 +2820,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 15,
+    "134": 13,
     "135": 14,
     "434": 7,
     "471": 3,
-    "675": 11,
-    "Obs": NaN
+    "675": 10,
+    "Obs": 5
   },
   {
     "ID_produto": "02TQMD3EN",
@@ -2148,12 +2834,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 89.99,
     "Promoçao": 44.99,
-    "134": 4,
-    "135": 27,
-    "434": 29,
-    "471": 2,
-    "675": 28,
-    "Obs": 89.99
+    "134": 2,
+    "135": 22,
+    "434": 16,
+    "471": 1,
+    "675": 17,
+    "Obs": 5
   },
   {
     "ID_produto": "4F8727VEN",
@@ -2162,12 +2848,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 69.99,
     "Promoçao": NaN,
-    "134": 2,
-    "135": 40,
-    "434": 38,
-    "471": 3,
+    "134": 0,
+    "135": 18,
+    "434": 28,
+    "471": 1,
     "675": 42,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "4F9MNMCEN",
@@ -2176,12 +2862,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 99.99,
     "Promoçao": NaN,
-    "134": 52,
+    "134": 46,
     "135": 13,
     "434": 30,
     "471": 34,
     "675": 3,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "4H2VYXLEN",
@@ -2190,12 +2876,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 99.99,
     "Promoçao": 59.99,
-    "134": 3,
-    "135": 1,
-    "434": 15,
-    "471": 15,
-    "675": 11,
-    "Obs": 99.99
+    "134": 1,
+    "135": -1,
+    "434": 11,
+    "471": 14,
+    "675": 10,
+    "Obs": 4
   },
   {
     "ID_produto": "4KB3H26EN",
@@ -2204,12 +2890,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 179.99,
     "Promoçao": NaN,
-    "134": 5,
-    "135": 17,
-    "434": 5,
+    "134": 2,
+    "135": 16,
+    "434": 4,
     "471": 2,
-    "675": 10,
-    "Obs": NaN
+    "675": 8,
+    "Obs": 5
   },
   {
     "ID_produto": "4KB3HJZEN",
@@ -2218,12 +2904,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 179.98999999999995,
     "Promoçao": NaN,
-    "134": 17,
-    "135": 124,
+    "134": 14,
+    "135": 122,
     "434": 14,
-    "471": 6,
-    "675": 14,
-    "Obs": NaN
+    "471": 3,
+    "675": 13,
+    "Obs": 5
   },
   {
     "ID_produto": "LZ7BN10SI",
@@ -2232,12 +2918,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 219.99000000000004,
     "Promoçao": NaN,
-    "134": 12,
-    "135": 23,
-    "434": 20,
-    "471": 16,
-    "675": 14,
-    "Obs": NaN
+    "134": 6,
+    "135": 22,
+    "434": 16,
+    "471": 13,
+    "675": 13,
+    "Obs": 5
   },
   {
     "ID_produto": "49FPN10EN",
@@ -2246,12 +2932,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 49.99,
     "Promoçao": NaN,
-    "134": 204,
-    "135": 381,
-    "434": 34,
-    "471": 164,
-    "675": 103,
-    "Obs": NaN
+    "134": 383,
+    "135": 727,
+    "434": 525,
+    "471": 607,
+    "675": 211,
+    "Obs": 5
   },
   {
     "ID_produto": "4HFPN0AEN",
@@ -2260,12 +2946,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 49.99,
     "Promoçao": NaN,
-    "134": 95,
-    "135": 146,
-    "434": 41,
-    "471": 128,
-    "675": 41,
-    "Obs": NaN
+    "134": 105,
+    "135": 115,
+    "434": 65,
+    "471": 98,
+    "675": 99,
+    "Obs": 5
   },
   {
     "ID_produto": "036H3VEN",
@@ -2274,12 +2960,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 129.99,
     "Promoçao": NaN,
-    "134": 35,
-    "135": 23,
-    "434": 13,
-    "471": 19,
-    "675": 31,
-    "Obs": NaN
+    "134": 32,
+    "135": 22,
+    "434": 9,
+    "471": 14,
+    "675": 11,
+    "Obs": 5
   },
   {
     "ID_produto": "036HA2FEN",
@@ -2288,12 +2974,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 129.99,
     "Promoçao": NaN,
-    "134": 12,
-    "135": 8,
-    "434": 8,
-    "471": 8,
+    "134": 9,
+    "135": 6,
+    "434": 7,
+    "471": 6,
     "675": 6,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "N3A7MD3EN",
@@ -2302,12 +2988,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 99.99,
     "Promoçao": NaN,
-    "134": 28,
-    "135": 43,
-    "434": 24,
-    "471": 11,
-    "675": 112,
-    "Obs": NaN
+    "134": 52,
+    "135": 12,
+    "434": 23,
+    "471": 9,
+    "675": 6,
+    "Obs": 5
   },
   {
     "ID_produto": "036H3REN",
@@ -2316,12 +3002,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 129.99,
     "Promoçao": NaN,
-    "134": 22,
-    "135": 27,
-    "434": 10,
-    "471": 8,
-    "675": 36,
-    "Obs": NaN
+    "134": 16,
+    "135": 24,
+    "434": 5,
+    "471": 3,
+    "675": 3,
+    "Obs": 5
   },
   {
     "ID_produto": "036HRY5EN",
@@ -2330,12 +3016,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 129.99,
     "Promoçao": NaN,
-    "134": 20,
-    "135": 7,
-    "434": 14,
-    "471": 25,
+    "134": 13,
+    "135": 6,
+    "434": 13,
+    "471": 24,
     "675": 0,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "N3A7M2H07S",
@@ -2344,12 +3030,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 99.99,
     "Promoçao": NaN,
-    "134": 15,
-    "135": 14,
+    "134": 36,
+    "135": 8,
     "434": 14,
-    "471": 8,
-    "675": 95,
-    "Obs": NaN
+    "471": 9,
+    "675": 41,
+    "Obs": 5
   },
   {
     "ID_produto": "0111N1007S",
@@ -2358,12 +3044,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 59.99,
     "Promoçao": NaN,
-    "134": 17,
-    "135": 28,
-    "434": 14,
-    "471": 17,
-    "675": 17,
-    "Obs": NaN
+    "134": 15,
+    "135": 15,
+    "434": 11,
+    "471": 3,
+    "675": 20,
+    "Obs": 5
   },
   {
     "ID_produto": "4AJEW18EN",
@@ -2375,9 +3061,9 @@ const produtosData = [
     "134": 0,
     "135": 12,
     "434": 15,
-    "471": 14,
+    "471": 22,
     "675": 15,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "4ANYN0AEN",
@@ -2386,12 +3072,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 89.99,
     "Promoçao": NaN,
-    "134": 45,
-    "135": 22,
-    "434": 54,
+    "134": -32,
+    "135": -9,
+    "434": 51,
     "471": 70,
-    "675": -4,
-    "Obs": NaN
+    "675": -9,
+    "Obs": 2
   },
   {
     "ID_produto": "4ANYN10EN",
@@ -2400,12 +3086,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 89.99,
     "Promoçao": NaN,
-    "134": 38,
-    "135": 92,
-    "434": 22,
+    "134": -47,
+    "135": 0,
+    "434": 19,
     "471": 54,
-    "675": 64,
-    "Obs": NaN
+    "675": 59,
+    "Obs": 3
   },
   {
     "ID_produto": "KHYN10VSN",
@@ -2414,12 +3100,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 239.99,
     "Promoçao": NaN,
-    "134": 8,
-    "135": 16,
-    "434": 16,
-    "471": 12,
-    "675": 12,
-    "Obs": NaN
+    "134": 7,
+    "135": 12,
+    "434": 15,
+    "471": 9,
+    "675": 11,
+    "Obs": 5
   },
   {
     "ID_produto": "KMD2RX8SI",
@@ -2431,9 +3117,9 @@ const produtosData = [
     "134": 8,
     "135": 18,
     "434": 9,
-    "471": 6,
-    "675": 9,
-    "Obs": NaN
+    "471": 4,
+    "675": 8,
+    "Obs": 5
   },
   {
     "ID_produto": "KMD2N10SI",
@@ -2442,12 +3128,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 139.99,
     "Promoçao": NaN,
-    "134": 22,
-    "135": 39,
-    "434": 12,
-    "471": 10,
-    "675": 22,
-    "Obs": NaN
+    "134": 20,
+    "135": 37,
+    "434": 11,
+    "471": 4,
+    "675": 21,
+    "Obs": 5
   },
   {
     "ID_produto": "7BDQ1JEN",
@@ -2456,12 +3142,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 139.99,
     "Promoçao": NaN,
-    "134": 11,
+    "134": 9,
     "135": 0,
-    "434": 15,
-    "471": 18,
-    "675": 2,
-    "Obs": NaN
+    "434": 14,
+    "471": 17,
+    "675": 1,
+    "Obs": 4
   },
   {
     "ID_produto": "76139YEN",
@@ -2470,12 +3156,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 139.99,
     "Promoçao": NaN,
-    "134": 9,
+    "134": 6,
     "135": 0,
     "434": 7,
     "471": 11,
     "675": 3,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "7CWQAXTEN",
@@ -2484,12 +3170,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 139.99,
     "Promoçao": NaN,
-    "134": 29,
-    "135": 10,
+    "134": 23,
+    "135": 6,
     "434": 0,
-    "471": 9,
+    "471": 6,
     "675": 0,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "7CZ7A2FEN",
@@ -2498,12 +3184,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 179.99,
     "Promoçao": NaN,
-    "134": 28,
+    "134": 27,
     "135": -1,
     "434": 0,
-    "471": 10,
+    "471": 9,
     "675": 0,
-    "Obs": NaN
+    "Obs": 2
   },
   {
     "ID_produto": "KFTJ2DSI",
@@ -2512,12 +3198,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 59.99,
     "Promoçao": NaN,
-    "134": 5,
+    "134": 4,
     "135": 5,
     "434": 8,
-    "471": 8,
-    "675": 8,
-    "Obs": NaN
+    "471": 0,
+    "675": 4,
+    "Obs": 4
   },
   {
     "ID_produto": "KFTJ2CSI",
@@ -2526,12 +3212,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 59.99,
     "Promoçao": NaN,
-    "134": 4,
+    "134": 3,
     "135": 5,
     "434": 8,
-    "471": 8,
-    "675": 8,
-    "Obs": NaN
+    "471": 0,
+    "675": 4,
+    "Obs": 4
   },
   {
     "ID_produto": "KFTK1SSI",
@@ -2540,12 +3226,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 69.99,
     "Promoçao": NaN,
-    "134": 6,
-    "135": 7,
+    "134": 2,
+    "135": 5,
     "434": 4,
-    "471": 9,
+    "471": 10,
     "675": 6,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KFT81QSI",
@@ -2555,11 +3241,11 @@ const produtosData = [
     "Preço_original": 69.99,
     "Promoçao": NaN,
     "134": 3,
-    "135": 5,
-    "434": 3,
-    "471": 2,
+    "135": 1,
+    "434": 2,
+    "471": 1,
     "675": 3,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KFR213WSI",
@@ -2569,11 +3255,11 @@ const produtosData = [
     "Preço_original": 89.99,
     "Promoçao": NaN,
     "134": 3,
-    "135": 4,
+    "135": 2,
     "434": -1,
     "471": 0,
     "675": 2,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "K5V913ZSI",
@@ -2583,11 +3269,11 @@ const produtosData = [
     "Preço_original": 229.99,
     "Promoçao": NaN,
     "134": 13,
-    "135": 24,
-    "434": 14,
+    "135": 23,
+    "434": 13,
     "471": 14,
     "675": 14,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "KGNN2HSI",
@@ -2597,11 +3283,11 @@ const produtosData = [
     "Preço_original": 239.99,
     "Promoçao": NaN,
     "134": 13,
-    "135": 13,
-    "434": 10,
-    "471": 7,
-    "675": 13,
-    "Obs": NaN
+    "135": 11,
+    "434": 8,
+    "471": 6,
+    "675": 12,
+    "Obs": 5
   },
   {
     "ID_produto": "KH0PN10SN",
@@ -2610,12 +3296,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 219.99,
     "Promoçao": NaN,
-    "134": 7,
-    "135": 16,
-    "434": 6,
-    "471": 8,
-    "675": 8,
-    "Obs": NaN
+    "134": 5,
+    "135": 14,
+    "434": 5,
+    "471": 5,
+    "675": 7,
+    "Obs": 5
   },
   {
     "ID_produto": "H9FL1CSN",
@@ -2624,12 +3310,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 239.99,
     "Promoçao": NaN,
-    "134": 5,
+    "134": 0,
     "135": 26,
-    "434": 7,
+    "434": 4,
     "471": 12,
-    "675": 4,
-    "Obs": NaN
+    "675": 3,
+    "Obs": 4
   },
   {
     "ID_produto": "H9V31BSN",
@@ -2638,12 +3324,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 199.99,
     "Promoçao": NaN,
-    "134": 58,
+    "134": 50,
     "135": 40,
     "434": 0,
     "471": 8,
     "675": -3,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "H9FK1CSN",
@@ -2652,12 +3338,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 239.99,
     "Promoçao": NaN,
-    "134": 4,
+    "134": 2,
     "135": 1,
-    "434": 8,
-    "471": 9,
-    "675": 4,
-    "Obs": NaN
+    "434": 5,
+    "471": 6,
+    "675": 3,
+    "Obs": 5
   },
   {
     "ID_produto": "HD351ASN",
@@ -2666,12 +3352,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 269.99,
     "Promoçao": NaN,
-    "134": 26,
-    "135": 12,
+    "134": 22,
+    "135": 10,
     "434": 17,
     "471": 28,
-    "675": 22,
-    "Obs": NaN
+    "675": 21,
+    "Obs": 5
   },
   {
     "ID_produto": "0241EACEN",
@@ -2680,12 +3366,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 69.99,
     "Promoçao": 54.99,
-    "134": 1,
+    "134": 0,
     "135": 3,
-    "434": 2,
-    "471": 5,
-    "675": 9,
-    "Obs": 69.99
+    "434": 1,
+    "471": 2,
+    "675": 2,
+    "Obs": 4
   },
   {
     "ID_produto": "0241LNHEN",
@@ -2696,10 +3382,10 @@ const produtosData = [
     "Promoçao": 54.99,
     "134": 0,
     "135": 0,
-    "434": 13,
+    "434": 12,
     "471": 0,
     "675": 2,
-    "Obs": 69.99
+    "Obs": 2
   },
   {
     "ID_produto": "4AKMNM2EN",
@@ -2709,11 +3395,11 @@ const produtosData = [
     "Preço_original": 59.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 6,
+    "135": 4,
     "434": 1,
-    "471": 14,
+    "471": 11,
     "675": 0,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "4EZ9M2HEN",
@@ -2725,9 +3411,9 @@ const produtosData = [
     "134": 0,
     "135": 1,
     "434": 18,
-    "471": 2,
+    "471": 0,
     "675": 7,
-    "Obs": 69.99
+    "Obs": 3
   },
   {
     "ID_produto": "4EZVNMCEN",
@@ -2737,11 +3423,11 @@ const produtosData = [
     "Preço_original": 79.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 48,
+    "135": 38,
     "434": 4,
-    "471": 9,
+    "471": 8,
     "675": 4,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "4HB51BEN",
@@ -2750,12 +3436,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 119.99,
     "Promoçao": NaN,
-    "134": 2,
+    "134": 1,
     "135": 0,
     "434": 0,
     "471": 2,
     "675": 6,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "H4CTN10SN",
@@ -2765,11 +3451,11 @@ const produtosData = [
     "Preço_original": 179.99,
     "Promoçao": NaN,
     "134": 0,
-    "135": 2,
-    "434": 9,
+    "135": 1,
+    "434": 7,
     "471": 1,
-    "675": 6,
-    "Obs": NaN
+    "675": 4,
+    "Obs": 4
   },
   {
     "ID_produto": "K0MTN0ASI",
@@ -2783,7 +3469,7 @@ const produtosData = [
     "434": 1,
     "471": 5,
     "675": 1,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "K6MX6USI",
@@ -2792,12 +3478,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 239.99,
     "Promoçao": NaN,
-    "134": 7,
+    "134": 4,
     "135": 0,
     "434": 5,
-    "471": 4,
-    "675": 16,
-    "Obs": NaN
+    "471": 1,
+    "675": 15,
+    "Obs": 4
   },
   {
     "ID_produto": "KCFRAX7SN",
@@ -2807,11 +3493,11 @@ const produtosData = [
     "Preço_original": 139.99,
     "Promoçao": NaN,
     "134": 2,
-    "135": 13,
-    "434": 3,
+    "135": 8,
+    "434": -1,
     "471": 2,
     "675": 0,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "0199AFPEN",
@@ -2820,12 +3506,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 49.99,
     "Promoçao": NaN,
-    "134": 11,
-    "135": 3,
+    "134": 10,
+    "135": 2,
     "434": 14,
     "471": 15,
     "675": 15,
-    "Obs": NaN
+    "Obs": 5
   },
   {
     "ID_produto": "140MN0AEN",
@@ -2837,9 +3523,9 @@ const produtosData = [
     "134": 0,
     "135": 0,
     "434": 0,
-    "471": 57,
+    "471": 53,
     "675": 0,
-    "Obs": NaN
+    "Obs": 1
   },
   {
     "ID_produto": "K5AP1ZSN",
@@ -2849,11 +3535,11 @@ const produtosData = [
     "Preço_original": 299.99,
     "Promoçao": NaN,
     "134": 7,
-    "135": 16,
+    "135": 8,
     "434": 2,
-    "471": 8,
-    "675": 12,
-    "Obs": NaN
+    "471": 6,
+    "675": 11,
+    "Obs": 5
   },
   {
     "ID_produto": "7CE71UEN",
@@ -2862,12 +3548,12 @@ const produtosData = [
     "Genero": "Feminino",
     "Preço_original": 239.99,
     "Promoçao": NaN,
-    "134": 9,
+    "134": 6,
     "135": 1,
     "434": 0,
-    "471": 8,
+    "471": 6,
     "675": 0,
-    "Obs": NaN
+    "Obs": 3
   },
   {
     "ID_produto": "KFT81XSI",
@@ -2881,7 +3567,7 @@ const produtosData = [
     "434": 0,
     "471": 0,
     "675": 2,
-    "Obs": NaN
+    "Obs": 2
   },
   {
     "ID_produto": "77UCN10EN",
@@ -2890,12 +3576,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 119.99,
     "Promoçao": NaN,
-    "134": 3,
+    "134": 1,
     "135": 4,
     "434": 0,
     "471": 2,
     "675": 7,
-    "Obs": NaN
+    "Obs": 4
   },
   {
     "ID_produto": "K43NN0ASI",
@@ -2904,12 +3590,12 @@ const produtosData = [
     "Genero": "Masculino",
     "Preço_original": 179.99,
     "Promoçao": NaN,
-    "134": 3,
+    "134": 14,
     "135": 3,
     "434": 2,
-    "471": 11,
-    "675": 12,
-    "Obs": NaN
+    "471": 10,
+    "675": 14,
+    "Obs": 5
   },
   {
     "ID_produto": "H1WN1CSN",
@@ -2921,8 +3607,8 @@ const produtosData = [
     "134": 9,
     "135": 0,
     "434": 2,
-    "471": 7,
-    "675": 10,
-    "Obs": NaN
+    "471": 2,
+    "675": 5,
+    "Obs": 4
   }
 ];
